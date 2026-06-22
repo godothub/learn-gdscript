@@ -1,0 +1,2211 @@
+# Simplified Chinese translations for Learn GDScript From Zero.
+# This file is distributed under the same license as the project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Learn GDScript From Zero\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: course/common/CustomHealthBar.tscn
+msgid "health = 100"
+msgstr "生命值 = 100"
+
+#: course/common/inventory/DictInventory.tscn
+#: course/lesson-26-looping-over-dictionaries/display-inventory/DisplayInventory.tscn
+msgid "Inventory"
+msgstr "背包"
+
+#: course/common/inventory/DictItem.tscn
+msgid "healing heart"
+msgstr "治疗之心"
+
+#: course/common/inventory/DictItem.tscn
+#: course/lesson-23-append-to-arrays/visuals/Crate.tscn
+#: course/lesson-24-access-array-indices/visuals/inventory/Item.tscn
+#: course/lesson-26-looping-over-dictionaries/display-inventory/DisplayInventory.tscn
+msgid "0"
+msgstr "0"
+
+#: course/lesson-11-time-delta/visuals/DemoRotatingSpriteFrame.tscn
+#: course/lesson-11-time-delta/visuals/DemoRotatingTime.tscn
+#: course/lesson-11-time-delta/visuals/ExampleRotatingSpriteFrame.tscn
+msgid "rotation: 0"
+msgstr "旋转：0"
+
+#: course/lesson-11-time-delta/visuals/DemoRotatingSpriteFrame.tscn
+#: course/lesson-11-time-delta/visuals/DemoRotatingTime.tscn
+#: course/lesson-11-time-delta/visuals/ExampleRotatingSpriteFrame.tscn
+msgid "frame speed: 0"
+msgstr "帧速度：0"
+
+#: course/lesson-11-time-delta/visuals/RobotRace.tscn
+msgid "With delta"
+msgstr "使用 delta"
+
+#: course/lesson-11-time-delta/visuals/RobotRace.tscn
+msgid "Constant distance"
+msgstr "固定距离"
+
+#: course/lesson-12-using-variables/visuals/VariableDefinition.tscn
+#: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
+msgid "var"
+msgstr "var"
+
+#: course/lesson-12-using-variables/visuals/VariableDefinition.tscn
+#: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
+msgid "variable_name"
+msgstr "变量名"
+
+#: course/lesson-12-using-variables/visuals/VariableDefinition.tscn
+#: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
+msgid "="
+msgstr "="
+
+#: course/lesson-12-using-variables/visuals/VariableDefinition.tscn
+#: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
+msgid "value"
+msgstr "值"
+
+#: course/lesson-14-multiplying/visuals/Graph.tscn
+#: course/lesson-16-2d-vectors/visuals/VectorVisual.tscn
+msgid "X"
+msgstr "X"
+
+#: course/lesson-14-multiplying/visuals/Graph.tscn
+#: course/lesson-16-2d-vectors/visuals/VectorVisual.tscn
+msgid "Y"
+msgstr "Y"
+
+#: course/lesson-16-2d-vectors/visuals/VectorVisual.tscn
+msgid "Vector2(100, 100)"
+msgstr "Vector2(100, 100)"
+
+#: course/lesson-17-while-loops/visuals/ExampleBoard.tscn
+msgid "grid_size = Vector2(3, 3)"
+msgstr "网格大小 = Vector2(3, 3)"
+
+#: course/lesson-17-while-loops/visuals/ExampleBoardWhile.tscn
+#: course/lesson-17-while-loops/visuals/ExampleRobotMoveRight.tscn
+#: course/lesson-17-while-loops/while_move/PracticeBoardWhile.tscn
+#: course/lesson-18-for-loops/for_move/PracticeBoardFor.tscn
+#: course/lesson-18-for-loops/visuals/BoardVisualFor.tscn
+#: course/lesson-18-for-loops/visuals/ExampleBoardFor.tscn
+msgid "cell = Vector2(0, 1)"
+msgstr "格子 = Vector2(0, 1)"
+
+#: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
+#: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
+#: course/lesson-25-creating-dictionaries/visuals/SyntaxAccessValue.tscn
+msgid "["
+msgstr "["
+
+#: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
+msgid "value_1"
+msgstr "值"
+
+#: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
+#: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
+msgid ","
+msgstr ","
+
+#: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
+msgid "value_2"
+msgstr "值"
+
+#: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
+#: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
+msgid "..."
+msgstr "..."
+
+#: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
+#: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
+#: course/lesson-25-creating-dictionaries/visuals/SyntaxAccessValue.tscn
+msgid "]"
+msgstr "]"
+
+#: course/lesson-2-your-first-error/ErrorExample.tscn
+msgid "The function \"move\" already exists in this class (at line 22)."
+msgstr "函数 \"move\" 已经存在于这个类中（第 22 行）。"
+
+#: course/lesson-21-strings/string_error/StringError.tscn
+msgid "INVALID NAME"
+msgstr "无效名称"
+
+#: course/lesson-21-strings/visuals/RobotToolTip.tscn
+msgid "This is a hint."
+msgstr "这是一条提示。"
+
+#: course/lesson-21-strings/visuals/RobotToolTip.tscn
+msgid "Hover over the Robot to learn more"
+msgstr "将鼠标悬停在机器人上以了解更多"
+
+#: course/lesson-21-strings/visuals/RobotWithNumberName.tscn
+msgid "70801"
+msgstr "70801"
+
+#: course/lesson-21-strings/visuals/RobotWithRegularName.tscn
+msgid "Robot"
+msgstr "机器人"
+
+#: course/lesson-22-functions-return-values/visuals/ExampleRoundingHealth.tscn
+msgid "Health:"
+msgstr "生命值："
+
+#: course/lesson-23-append-to-arrays/clearing-meals/ClearingMeals.tscn
+#: course/lesson-23-append-to-arrays/visuals/OrderMeals.tscn
+msgid "Pending orders"
+msgstr "待处理订单"
+
+#: course/lesson-23-append-to-arrays/clearing-meals/ClearingMeals.tscn
+#: course/lesson-23-append-to-arrays/visuals/OrderMeals.tscn
+msgid "Completed"
+msgstr "已完成"
+
+#: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
+msgid "array_name"
+msgstr "数组名"
+
+#: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
+msgid "index"
+msgstr "索引"
+
+#: course/lesson-25-creating-dictionaries/visuals/ErrorDuplicateKey.tscn
+msgid "Error: Duplicate key found in Dictionary literal"
+msgstr "错误：字典字面量中发现重复键"
+
+#: course/lesson-25-creating-dictionaries/visuals/SyntaxAccessValue.tscn
+msgid "dictionary"
+msgstr "字典"
+
+#: course/lesson-25-creating-dictionaries/visuals/SyntaxAccessValue.tscn
+msgid "key"
+msgstr "键"
+
+#: course/lesson-26-looping-over-dictionaries/display-inventory/DisplayInventory.tscn
+msgid "Healing Heart"
+msgstr "治疗之心"
+
+#: course/lesson-26-looping-over-dictionaries/display-inventory/DisplayInventory.tscn
+msgid "Gems"
+msgstr "宝石"
+
+#: course/lesson-26-looping-over-dictionaries/display-inventory/DisplayInventory.tscn
+msgid "Sword"
+msgstr "剑"
+
+#: course/lesson-27-value-types/display-energy/DisplayingEnergy.tscn
+msgid "Energy:"
+msgstr "能量："
+
+#: course/lesson-27-value-types/display-energy/DisplayingEnergy.tscn
+msgid "?? / 100"
+msgstr "?? / 100"
+
+#: course/lesson-27-value-types/player-input/PlayerInput.tscn
+msgid "Select count"
+msgstr "选择数量"
+
+#: course/lesson-27-value-types/player-input/PlayerInput.tscn
+#: ui/components/popups/ConfirmPopup.tscn
+#: ui/components/popups/PracticeLeaveUnfinishedPopup.tscn
+msgid "Cancel"
+msgstr "取消"
+
+#: course/lesson-27-value-types/player-input/PlayerInput.tscn
+#: ui/components/popups/ReportFormPopup.tscn
+msgid "OK"
+msgstr "确定"
+
+#: course/lesson-27-value-types/visuals/ErrorInvalidOperands.tscn
+msgid "Invalid operands 'String' and 'int' in operator '+'."
+msgstr "运算符 '+' 的操作数 'String' 和 'int' 无效。"
+
+#: course/lesson-28-specifying-types/ErrorInvalidOperands2.tscn
+msgid "Invalid operands for operator."
+msgstr "运算符的操作数无效。"
+
+#: course/lesson-28-specifying-types/ErrorInvalidType.tscn
+msgid "Parser Error: The assigned value's type (float) doesn't match the variable's type (Vector2)."
+msgstr "解析器错误：赋值的类型（float）与变量的类型（Vector2）不匹配。"
+
+#: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
+#: course/lesson-5-your-first-function/VisualFunctionDefinition.tscn
+#: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
+msgid ":"
+msgstr ":"
+
+#: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
+msgid "Type"
+msgstr "类型"
+
+#: course/lesson-5-your-first-function/VisualFunctionDefinition.tscn
+#: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
+msgid "func"
+msgstr "func"
+
+#: course/lesson-5-your-first-function/VisualFunctionDefinition.tscn
+#: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
+msgid "name"
+msgstr "名称"
+
+#: course/lesson-5-your-first-function/VisualFunctionDefinition.tscn
+#: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
+msgid "("
+msgstr "("
+
+#: course/lesson-5-your-first-function/VisualFunctionDefinition.tscn
+#: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
+msgid ")"
+msgstr ")"
+
+#: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
+msgid "parameter_1"
+msgstr "参数_1"
+
+#: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
+msgid "parameter_2"
+msgstr "参数_2"
+
+#: ui/UILesson.tscn
+msgid "Title"
+msgstr "标题"
+
+#: ui/UILesson.tscn
+msgid "Practices"
+msgstr "练习"
+
+#: ui/UINavigator.tscn
+msgid "Go back to the main menu"
+msgstr "返回主菜单"
+
+#: ui/UINavigator.tscn
+msgid "Open the course index"
+msgstr "打开课程目录"
+
+#: ui/UINavigator.tscn ui/UINavigator.gd:372
+msgid "Go back in your navigation history"
+msgstr "导航历史回退"
+
+#: ui/UINavigator.tscn ui/components/popups/ReportFormPopup.tscn
+msgid "Report an issue"
+msgstr "报告问题"
+
+#: ui/UINavigator.tscn
+msgid "Configure the app"
+msgstr "配置应用"
+
+#: ui/UIPractice.tscn
+msgid "Suggested Solution"
+msgstr "推荐解法"
+
+#: ui/UIPractice.tscn
+msgid ""
+"Use the suggested solution.\n"
+"\n"
+"Warning: Using the suggested solution will leave this practice unfinished.\n"
+"You can come back and try to solve it yourself later."
+msgstr ""
+"使用建议答案。\n"
+"\n"
+"警告：使用建议答案会让本练习保持未完成状态。\n"
+"你之后可以回来尝试自己解决。"
+
+#: ui/UIPractice.tscn
+msgid "Use Solution"
+msgstr "使用解法"
+
+#: ui/UIPractice.tscn
+msgid "Leave unfinished practice?"
+msgstr "要离开未完成的练习吗？"
+
+#: ui/components/BigGreenButton.tscn
+msgid "Button"
+msgstr "按钮"
+
+#: ui/components/CodeEditor.tscn
+msgid "Toggle the code editor expanded."
+msgstr "展开或收起代码编辑器。"
+
+#: ui/components/CodeEditor.tscn
+msgid "Run your code."
+msgstr "运行你的代码。"
+
+#: ui/components/CodeEditor.tscn
+msgid "Run"
+msgstr "运行"
+
+#: ui/components/CodeEditor.tscn
+msgid "Toggle the game viewport paused."
+msgstr "暂停或继续游戏视口。"
+
+#: ui/components/CodeEditor.tscn
+msgid "Pause"
+msgstr "暂停"
+
+#: ui/components/CodeEditor.tscn
+msgid "Reset your code to the starting point."
+msgstr "将代码重置为起始状态。"
+
+#: ui/components/CodeEditor.tscn ui/components/RunnableCodeExample.tscn
+msgid "Reset"
+msgstr "重置"
+
+#: ui/components/CodeEditor.tscn
+msgid "Show this practice's solution code."
+msgstr "显示本练习的答案代码。"
+
+#: ui/components/CodeEditor.tscn
+msgid "Solution"
+msgstr "解答"
+
+#: ui/components/CodeEditor.tscn
+msgid "Toggle the output console's visibility."
+msgstr "显示或隐藏输出控制台。"
+
+#: ui/components/CodeEditor.tscn ui/components/OutputConsole.tscn
+msgid "Output"
+msgstr "输出"
+
+#: ui/components/CodeEditor.tscn
+msgid "Continue the course."
+msgstr "继续课程。"
+
+#: ui/components/CodeEditor.tscn ui/components/popups/LessonDonePopup.tscn
+#: ui/components/popups/PracticeDonePopup.tscn
+msgid "Continue"
+msgstr "继续"
+
+#: ui/components/DebuggerConsoleMonitoredVariable.tscn
+#: ui/components/OutputConsolePrintMessage.tscn
+msgid "Value"
+msgstr "值"
+
+#: ui/components/FullScreenButton.tscn
+msgid ""
+"Toggle the app full-screen.\n"
+"Shortcut: F11"
+msgstr ""
+"切换应用全屏。\n"
+"快捷键：F11"
+
+#: ui/components/GameView.tscn
+msgid "Paused"
+msgstr "已暂停"
+
+#: ui/components/GlossaryPopup.tscn
+msgid "Term"
+msgstr "术语"
+
+#: ui/components/GlossaryPopup.tscn ui/components/popups/ErrorOverlayPopup.tscn
+msgid "Our error explanation."
+msgstr "我们的错误说明。"
+
+#: ui/components/OutputConsoleErrorMessage.tscn
+msgid "INFO"
+msgstr "信息"
+
+#: ui/components/OutputConsoleErrorMessage.tscn
+msgid "Click to highlight the relevant part of your code"
+msgstr "点击以高亮代码中的相关部分"
+
+#: ui/components/OutputConsoleErrorMessage.tscn
+msgid "in"
+msgstr "在"
+
+#: ui/components/OutputConsoleErrorMessage.tscn
+msgid "at"
+msgstr "位于"
+
+#: ui/components/OutputConsoleErrorMessage.tscn
+msgid "line 0, column -1"
+msgstr "第 0 行，第 -1 列"
+
+#: ui/components/OutputConsoleErrorMessage.tscn
+msgid "Click to learn about external errors"
+msgstr "点击了解外部错误"
+
+#: ui/components/OutputConsoleErrorMessage.tscn
+msgid "Sometimes errors are reported outside of your code. Why does that happen?"
+msgstr "有时候会报告你的代码之外的错误。为什么会这样？"
+
+#: ui/components/OutputConsoleErrorMessage.tscn
+msgid "Explain"
+msgstr "解释"
+
+#: ui/components/QuitButton.tscn
+msgid ""
+"Quit the app.\n"
+"Shortcut: Alt+F4"
+msgstr ""
+"退出应用。\n"
+"快捷键：Alt+F4"
+
+#: ui/components/Revealer.tscn
+msgid "Expand"
+msgstr "展开"
+
+#: ui/components/RunnableCodeExample.tscn
+msgid "run()"
+msgstr "run()"
+
+#: ui/components/RunnableCodeExample.tscn
+msgid "step"
+msgstr "步骤"
+
+#: ui/components/RunnableCodeExampleDebugger.tscn
+msgid "Debugger"
+msgstr "调试"
+
+#: ui/components/ScrollableTextBox.tscn
+msgid "Placeholder text"
+msgstr "占位文本"
+
+#: ui/components/popups/ConfirmPopup.tscn
+#: ui/components/popups/PracticeLeaveUnfinishedPopup.tscn
+msgid "Confirm"
+msgstr "确认"
+
+#: ui/components/popups/ErrorOverlayPopup.tscn
+msgid "Why this happens"
+msgstr "为什么会这样"
+
+#: ui/components/popups/ErrorOverlayPopup.tscn
+msgid "How to fix this"
+msgstr "如何修正"
+
+#: ui/components/popups/ErrorOverlayPopup.tscn
+msgid "Our suggestion on how to fix it."
+msgstr "我们建议的修正方法。"
+
+#: ui/components/popups/ErrorOverlayPopup.tscn
+msgid ""
+"Sorry, we don't have this particular error message covered yet!\n"
+"\n"
+"Please, use the Report button in the top-right corner to tell us more about how you've got it, and we will try to improve our knowledge base for the next version of the application.\n"
+"\n"
+"Thank you!"
+msgstr ""
+"抱歉，我们还没有处理这条错误消息！\n"
+"\n"
+"请使用右上角的[b]报告[/b]按钮，告诉我们你是如何得到这个错误的，我们会尝试在下个版本的应用程序中改善知识库。"
+
+#: ui/components/popups/ErrorOverlayPopup.tscn
+msgid "Hide"
+msgstr "隐藏"
+
+#: ui/components/popups/ExternalErrorPopup.tscn
+msgid "Where do external errors come from?"
+msgstr "外部错误是从哪里来的？"
+
+#: ui/components/popups/ExternalErrorPopup.tscn
+msgid ""
+"Lessons in this course are designed so you only need to edit the [b]important bits[/b]. But there is much more code outside of what you see that makes the project run.\n"
+"\n"
+"This means that sometimes changes you make can affect code you have no control over. But don't worry, you can still fix all the issues yourself with the code you [b]can[/b] edit!\n"
+"\n"
+"[i]This is like how game engines work too.[/i] There is a lot of hidden code that they execute to ensure your project runs smoothly. And yet, an error in your scripts can break them. We'll try to explain how to address each individual error that you face. Quick, click the [b]Explain[/b] button next to the error message!"
+msgstr ""
+"本教程的课程中，你都只需要编辑[b]重要的部分[/b]。但在你看到的代码之外，其实还有非常多的代码，才使得项目能够运行起来。\n"
+"\n"
+"也就是说，有时候你所作出的修改可能会影响到你无法控制的代码。不过不用担心，你还是可以通过修改你[b]能够[/b]编辑的代码来修复所有这些问题。\n"
+"\n"
+"[i]这也正类似于游戏引擎的工作原理。[/i]很多的代码是被隐藏的，有了这些代码，你的项目才能够顺利运行。但同时，你的脚本中的错误就可能会让它们无法正常工作。我们会尝试解释如何解决你所遇到的每一个问题。很简单，点击错误消息旁边的[b]解释[/b]按钮就行了！"
+
+#: ui/components/popups/ExternalErrorPopup.tscn
+msgid "Got it!"
+msgstr "了解！"
+
+#: ui/components/popups/LessonDonePopup.tscn
+msgid "Lesson complete!"
+msgstr "课程完成！"
+
+#: ui/components/popups/LessonDonePopup.tscn
+msgid ""
+"But there are still some practices\n"
+"that you've skipped."
+msgstr ""
+"不过还有一些练习\n"
+"你之前跳过了。"
+
+#: ui/components/popups/LessonDonePopup.tscn
+msgid ""
+"[b]Stay[/b] and revisit the study material,\n"
+"or [b]continue[/b] the course."
+msgstr ""
+"[b]留下[/b]复习学习材料，\n"
+"或者[b]继续[/b]课程。"
+
+#: ui/components/popups/LessonDonePopup.tscn
+#: ui/components/popups/PracticeDonePopup.tscn
+msgid "Stay"
+msgstr "留下"
+
+#: ui/components/popups/PracticeDonePopup.tscn
+msgid "Well done!"
+msgstr "干得漂亮！"
+
+#: ui/components/popups/PracticeDonePopup.tscn
+msgid "You completed the practice."
+msgstr "你完成了练习。"
+
+#: ui/components/popups/PracticeDonePopup.tscn
+msgid ""
+"[b]Stay[/b] and play around,\n"
+"or [b]continue[/b] the course."
+msgstr ""
+"[b]留下[/b]继续尝试，\n"
+"或者[b]继续[/b]课程。"
+
+#: ui/components/popups/PracticeListPopup.tscn
+msgid "Practice List"
+msgstr "练习列表"
+
+#: ui/components/popups/PracticeListPopup.tscn
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Close"
+msgstr "关闭"
+
+#: ui/components/popups/ReportFormPopup.tscn
+msgid ""
+"Use the link below to report a bug, typo, translation issue, or lesson error: [b][url=https://github.com/godothub/learn-gdscript/issues]Report an issue on GitHub[/url][/b]\n"
+"\n"
+"[font=res://ui/theme/fonts/font_title.tres]What is GitHub[/font]\n"
+"\n"
+"GitHub is a website where developers share and work on open-source projects. Open-source means the code is public and anyone can read it, report problems, or help improve it.\n"
+"\n"
+"This app is open-source, and we currently use GitHub to track bugs and improvements.\n"
+"\n"
+"[font=res://ui/theme/fonts/font_title.tres]How to report an issue[/font]\n"
+"\n"
+"1. Click the first link at the top of this page to go to the [i]GitHub Issues[/i] page.\n"
+"2. Use the search bar to verify that your issue has not been reported already.\n"
+"3. Click the [i]New Issue[/i] button.\n"
+"4. Fill out the form to describe what went wrong.\n"
+"\n"
+"You will need a free GitHub account to do this.\n"
+"\n"
+"Please include as much detail as you can, such as what device you are using and what you were doing when the problem happened. A screenshot also helps a lot.\n"
+"\n"
+"[center]Thank you for helping make this app better.[/center]"
+msgstr ""
+"使用下面的链接报告 bug、错别字、翻译问题或课程错误：[b][url=https://github.com/godothub/learn-gdscript/issues]在 GitHub 上报告问题[/url][/b]\n"
+"\n"
+"[font=res://ui/theme/fonts/font_title.tres]什么是 GitHub[/font]\n"
+"\n"
+"GitHub 是开发者分享和协作开发开源项目的网站。开源表示代码是公开的，任何人都可以阅读、报告问题或帮助改进。\n"
+"\n"
+"本应用是开源项目，我们目前使用 GitHub 跟踪 bug 和改进建议。\n"
+"\n"
+"[font=res://ui/theme/fonts/font_title.tres]如何报告问题[/font]\n"
+"\n"
+"1. 点击本页顶部的第一个链接，打开 [i]GitHub Issues[/i] 页面。\n"
+"2. 使用搜索栏确认你的问题还没有被别人报告过。\n"
+"3. 点击 [i]New Issue[/i] 按钮。\n"
+"4. 填写表单，描述你遇到的问题。\n"
+"\n"
+"你需要一个免费的 GitHub 账号才能完成这些操作。\n"
+"\n"
+"请尽量提供详细信息，例如你使用的设备，以及问题发生时你正在做什么。如果能附上截图也会很有帮助。\n"
+"\n"
+"[center]感谢你帮助改进这个应用。[/center]"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Configure the App"
+msgstr "配置应用"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Language"
+msgstr "语言"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "About community translations"
+msgstr "关于社区翻译"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Change the course's language to one of the community-contributed ones."
+msgstr "将课程语言切换为可用语言。"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Text Size"
+msgstr "文本大小"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Increase or lower the size of all text in the app."
+msgstr "增大或减小应用中所有文字的大小。"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Sample text"
+msgstr "示例文本"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Scroll sensitivity"
+msgstr "滚轮灵敏度"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Increase or lower the scrolling speed with the mouse wheel or the touchpad."
+msgstr "增大或减小鼠标滚轮或触控板的滚动速度。"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Framerate cap"
+msgstr "帧率上限"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Limit the app's framerate. Lower values make the app use less resources, especially when running in the browser, but may feel less fluid."
+msgstr "限制应用帧率。较低的值会减少资源占用，尤其是在浏览器中运行时，但可能感觉不够流畅。"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "60 FPS"
+msgstr "60 FPS"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "30 FPS"
+msgstr "30 FPS"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "No Limit"
+msgstr "无限制"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Lower contrast"
+msgstr "降低对比度"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Lower the text's brightness."
+msgstr "降低文字亮度。"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Enabled"
+msgstr "已启用"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Dyslexia Font"
+msgstr "阅读障碍字体"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Change the text style to make the text easier to read if you have dyslexia. This option is incompatible with languages like Chinese and Japanese."
+msgstr "更改文字样式，让有阅读障碍的用户更容易阅读。此选项与中文、日文等语言不兼容。"
+
+#: ui/components/popups/SettingsPopup.tscn
+msgid "Apply"
+msgstr "应用"
+
+#: ui/screens/course_outliner/CourseLessonDetails.tscn
+msgid "Lesson Title Goes Here"
+msgstr "此处为课程名称"
+
+#: ui/screens/course_outliner/CourseLessonDetails.tscn
+msgid "Lesson read"
+msgstr "课程进度"
+
+#: ui/screens/course_outliner/CourseLessonDetails.tscn
+msgid "Quizzes completed"
+msgstr "已完成小问答"
+
+#: ui/screens/course_outliner/CourseLessonDetails.tscn
+msgid "0 / 0"
+msgstr "0 / 0"
+
+#: ui/screens/course_outliner/CourseLessonDetails.tscn
+msgid "Practices completed"
+msgstr "已完成练习"
+
+#: ui/screens/course_outliner/CourseLessonDetails.tscn
+msgid "Amount of Translated Text"
+msgstr "已翻译文本数量"
+
+#: ui/screens/course_outliner/CourseLessonDetails.tscn
+msgid "0%"
+msgstr "0%"
+
+#: ui/screens/course_outliner/CourseLessonDetails.tscn
+#: ui/screens/course_outliner/CourseLessonDetails.gd:101
+msgid "Start Lesson"
+msgstr "开始课程"
+
+#: ui/screens/course_outliner/CourseLessonItem.tscn
+msgid "L12."
+msgstr "L12."
+
+#: ui/screens/course_outliner/CourseLessonItem.tscn
+msgid "Lesson Title"
+msgstr "课程标题"
+
+#: ui/screens/course_outliner/CourseOutliner.tscn
+msgid "Course Index -"
+msgstr "课程目录 -"
+
+#: course/CourseLearnGDScriptIndex.gd
+msgid "Learn GDScript From Zero"
+msgstr "零基础学习 GDScript"
+
+#: ui/screens/course_outliner/CourseOutliner.tscn
+msgid "Course Title Goes Here"
+msgstr "此处为教程标题"
+
+#: ui/screens/course_outliner/CourseOutliner.tscn
+msgid "Reset Progress"
+msgstr "重置进度"
+
+#: ui/screens/course_outliner/CourseOutliner.tscn
+msgid "Confirm Resetting Progress"
+msgstr "确认重置进度"
+
+#: ui/components/popups/CourseCompletedPopup.tscn
+msgid "Course Completed"
+msgstr "课程已完成"
+
+#: ui/components/popups/CourseCompletedPopup.tscn
+msgid "Visit godothub.com to join the community."
+msgstr "访问 godothub.com 加入社群。"
+
+#: ui/components/popups/CourseCompletedPopup.tscn
+msgid "Course List"
+msgstr "课程列表"
+
+#: ui/components/popups/CourseCompletedPopup.tscn
+msgid "Main Menu"
+msgstr "主界面"
+
+#: ui/screens/lesson/UIBaseQuiz.tscn
+msgid "Question"
+msgstr "问题"
+
+#: ui/screens/lesson/UIBaseQuiz.tscn
+msgid ""
+"You've already answered this quiz correctly before.\n"
+"Feel free to try it again to refresh your memory!"
+msgstr ""
+"你之前已经正确回答过这个小测验。\n"
+"也可以再试一次来复习！"
+
+#: ui/screens/lesson/UIBaseQuiz.tscn
+msgid "Explanation"
+msgstr "说明"
+
+#: ui/screens/lesson/UIBaseQuiz.tscn
+msgid "You need to try to answer once before you can skip a quiz."
+msgstr "你需要先尝试回答一次，才能跳过小测验。"
+
+#: ui/screens/lesson/UIBaseQuiz.tscn
+msgid "Skip"
+msgstr "跳过"
+
+#: ui/screens/lesson/UIBaseQuiz.tscn
+msgid "Submit"
+msgstr "提交"
+
+#: ui/screens/lesson/UIBaseQuiz.tscn
+msgid "You're right!"
+msgstr "答对了！"
+
+#: ui/screens/lesson/UIBaseQuiz.tscn
+msgid "Answers here"
+msgstr "请在此处作答"
+
+#: ui/screens/lesson/UIPracticeButton.tscn
+msgid "Practice title"
+msgstr "练习标题"
+
+#: ui/screens/lesson/UIPracticeButton.tscn
+msgid ""
+"You've already completed this practice before.\n"
+"You can give it another go if you want to test your skills!"
+msgstr ""
+"你之前已经完成过这个练习。\n"
+"如果想检验自己的能力，可以再试一次！"
+
+#: ui/screens/lesson/UIPracticeButton.tscn
+msgid "next"
+msgstr "下一个"
+
+#: ui/screens/lesson/UIPracticeButton.tscn
+msgid "Open this practice."
+msgstr "打开这个练习。"
+
+#: ui/screens/lesson/UIPracticeButton.tscn
+msgid "Practice"
+msgstr "练习"
+
+#: ui/screens/lesson/UIPracticeButton.tscn
+msgid "You are here"
+msgstr "你在这里"
+
+#: ui/screens/lesson/quizzes/QuizAnswerButton.tscn
+msgid "Answer label"
+msgstr "回答标签"
+
+#: ui/screens/practice/PracticeHint.tscn
+msgid "Show Hint"
+msgstr "显示提示"
+
+#: ui/screens/practice/PracticeInfoPanel.tscn
+msgid "Summary - Lesson Name"
+msgstr "总结 - 课程名称"
+
+#: ui/screens/practice/PracticeInfoPanel.tscn
+msgid "Goals"
+msgstr "目标"
+
+#: ui/screens/practice/PracticeInfoPanel.tscn
+msgid "Hints"
+msgstr "提示"
+
+#: ui/screens/practice/PracticeInfoPanel.tscn
+msgid "Checks"
+msgstr "检查"
+
+#: ui/screens/practice/PracticeInfoPanel.tscn
+msgid "Documentation"
+msgstr "文档"
+
+#: ui/screens/practice/PracticeInfoPanel.tscn
+msgid "Open the list of practices for this lesson."
+msgstr "打开本课练习列表。"
+
+#: ui/screens/practice/PracticeInfoPanel.tscn
+msgid "Open Practice List"
+msgstr "打开练习列表"
+
+#: ui/screens/practice/PracticeTestDisplay.tscn
+msgid "Test text"
+msgstr "测试文本"
+
+#: ui/screens/welcome_screen/WelcomeScreen.tscn
+#: ui/screens/welcome_screen/WelcomeScreen.gd:55
+msgid "START"
+msgstr "开始"
+
+#: ui/screens/welcome_screen/WelcomeScreen.tscn
+msgid "SELECT LESSON"
+msgstr "选择课程"
+
+#: ui/screens/welcome_screen/WelcomeScreen.tscn
+msgid "OPTIONS"
+msgstr "选项"
+
+#: ui/screens/welcome_screen/WelcomeScreen.tscn
+msgid "QUIT"
+msgstr "退出"
+
+#: ui/screens/welcome_screen/WelcomeScreen.gd
+msgid "Learn GDScript"
+msgstr "零基础学习"
+
+#: ui/screens/welcome_screen/WelcomeScreen.gd
+msgid "From ZERO"
+msgstr "GDScript"
+
+#: ui/screens/welcome_screen/WelcomeScreen.tscn
+msgid "An open source project by GDQuest"
+msgstr "GDQuest 交互式学习平台"
+
+#: course/lesson-1-what-code-is-like/first_practice/TestsWhatCodeIsLike.gd:5
+msgid "Run The Code"
+msgstr "运行代码"
+
+#: course/lesson-1-what-code-is-like/first_practice/TestsWhatCodeIsLike.gd:5
+msgid "Press the Run button to run the code"
+msgstr "按下 Run 按钮运行代码"
+
+#: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:16
+msgid "Character Is Moving In A Circle Clockwise"
+msgstr "角色正在顺时针绕圈移动"
+
+#: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:21
+#: course/lesson-10-the-game-loop/rotating-sprite/TestsRotating.gd:26
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:33
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:46
+msgid "Did you use rotate() to make the sprite rotate?"
+msgstr "你是否使用 rotate() 让精灵旋转？"
+
+#: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:23
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:35
+msgid "Did you use move_local_x() to make the sprite move locally?"
+msgstr "你是否使用 move_local_x() 让精灵沿本地坐标移动？"
+
+#: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:26
+#: course/lesson-10-the-game-loop/rotating-sprite/TestsRotating.gd:28
+msgid "The robot is turning in the wrong direction!"
+msgstr "机器人转错方向了！"
+
+#: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:28
+msgid "The character didn't move as expected."
+msgstr "角色没有按预期移动。"
+
+#: course/lesson-10-the-game-loop/rotating-sprite/TestsRotating.gd:15
+msgid "Character Is Rotating Clockwise"
+msgstr "角色正在顺时针旋转"
+
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:20
+msgid "Moving In A Circle"
+msgstr "绕圈移动"
+
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:21
+msgid "Movement Is Time Dependent"
+msgstr "移动与时间相关"
+
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:22
+msgid "Movement Speed Is Correct"
+msgstr "移动速度正确"
+
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:47
+msgid "You need to use delta in your code. Multiplying by delta makes the movement time-dependent."
+msgstr "你需要在代码中使用 delta。乘以 delta 会让移动与时间相关。"
+
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:48
+msgid "Both rotate() and move_local_x() need to multiply their value by delta, like this: rotate(2 * delta) and move_local_x(100 * delta)."
+msgstr "rotate() 和 move_local_x() 都需要把数值乘以 delta，例如：rotate(2 * delta) 和 move_local_x(100 * delta)。"
+
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:55
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:45
+msgid "The _process function is missing; did you remove it?"
+msgstr "缺少 _process 函数；你是不是把它删掉了？"
+
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:69
+msgid "It looks like you stored values in variables before passing them to the functions."
+msgstr "看起来你先把数值存到了变量里，再传给函数。"
+
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:70
+msgid "That works in GDScript, but we cannot check the values automatically here."
+msgstr "这在 GDScript 中是有效的，但这里无法自动检查这些值。"
+
+#: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:71
+msgid "Please write the values directly inside the function calls, like this: rotate(2 * delta) and move_local_x(100 * delta)."
+msgstr "请把数值直接写在函数调用中，例如：rotate(2 * delta) 和 move_local_x(100 * delta)。"
+
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:23
+msgid "Rotating Character Is Time Dependent"
+msgstr "角色旋转与时间相关"
+
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:24
+msgid "Rotation Speed Is 2 Radians Per Second"
+msgstr "旋转速度为每秒 2 弧度"
+
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:31
+msgid "You need to use delta in the rotate() call. Delta is what makes the rotation time-dependent. Try rotate(2 * delta)."
+msgstr "你需要在 rotate() 调用中使用 delta。delta 会让旋转与时间相关。试试 rotate(2 * delta)。"
+
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:38
+msgid "Delta needs to be inside the parentheses of rotate(), not outside. You need to multiply the speed value by delta inside the call, like this: rotate(2 * delta)."
+msgstr "delta 需要写在 rotate() 的括号内，而不是外面。你需要在调用中把速度值乘以 delta，例如：rotate(2 * delta)。"
+
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:53
+msgid "It looks like you stored the value in a variable before using it."
+msgstr "看起来你在使用这个值之前，先把它存进了变量。"
+
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:54
+msgid "That's valid, but we can't check the value automatically."
+msgstr "这是有效写法，但我们无法自动检查这个值。"
+
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:55
+msgid "Please write it directly in the function call: rotate(2 * delta)."
+msgstr "请直接写在函数调用中：rotate(2 * delta)。"
+
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:63
+msgid "It looks like delta is not being multiplied."
+msgstr "看起来 delta 没有被相乘。"
+
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:64
+msgid "You need to use the * sign to multiply the speed by delta inside the parentheses, like this: rotate(2 * delta)."
+msgstr "你需要在括号内使用 * 符号把速度乘以 delta，例如：rotate(2 * delta)。"
+
+#: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:77
+msgid "The rotation speed is not right. The robot should rotate 2 radians per second. Make sure the call looks like this: rotate(2 * delta)."
+msgstr "旋转速度不正确。机器人应该每秒旋转 2 弧度。请确保调用像这样：rotate(2 * delta)。"
+
+#: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:17
+msgid "Angular Speed Variable Is Script Wide"
+msgstr "angular_speed 变量是脚本级变量"
+
+#: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:18
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:18
+msgid "Angular Speed Has Value Of 4"
+msgstr "angular_speed 的值为 4"
+
+#: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:19
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:19
+msgid "Angular Speed Is Used In Process Function"
+msgstr "angular_speed 在 _process 函数中被使用"
+
+#: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:24
+msgid "The angular_speed isn't script-wide. Did you define it outside of the function?"
+msgstr "angular_speed 不是脚本级变量。你是否把它定义在函数外部？"
+
+#: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:30
+msgid "The angular speed variable doesn't exist or isn't script-wide. Make it script-wide first."
+msgstr "angular_speed 变量不存在，或不是脚本级变量。请先让它成为脚本级变量。"
+
+#: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:34
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:36
+msgid "Angular speed variable's value is %s; It should be 4."
+msgstr "angular_speed 变量的值是 %s；它应该是 4。"
+
+#: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:40
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:42
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:59
+msgid "The '_process(delta)' function is missing; did you remove it?"
+msgstr "缺少 _process(delta) 函数；你是不是把它删掉了？"
+
+#: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:51
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:51
+msgid "The rotate() call must multiply angular_speed by delta (e.g. rotate(angular_speed * delta))."
+msgstr "rotate() 调用必须把 angular_speed 乘以 delta（例如 rotate(angular_speed * delta)）。"
+
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:17
+msgid "Has Angular Speed Variable"
+msgstr "存在 angular_speed 变量"
+
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:20
+msgid "Each Function Uses The Same Variable"
+msgstr "每个函数都使用同一个变量"
+
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:21
+msgid "Angular Speed Is Used In Setter Function"
+msgstr "angular_speed 在 setter 函数中被使用"
+
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:26
+msgid "The angular_speed variable doesn't exist. Did you define it with the var keyword?"
+msgstr "angular_speed 变量不存在。你是否用 var 关键字定义了它？"
+
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:32
+msgid "The angular speed variable doesn't exist, can't test if it has a value of 4."
+msgstr "angular_speed 变量不存在，无法测试它的值是否为 4。"
+
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:63
+msgid "It looks like you declared angular_speed more than once. It should only be defined once."
+msgstr "看起来你声明了多次 angular_speed。它应该只定义一次。"
+
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:70
+msgid "The 'set_angular_speed(new_angular_speed)' function is missing; did you remove it?"
+msgstr "缺少 set_angular_speed(new_angular_speed) 函数；你是不是把它删掉了？"
+
+#: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:78
+msgid "The set_angular_speed() function doesn't seem to use the angular_speed variable."
+msgstr "set_angular_speed() 函数似乎没有使用 angular_speed 变量。"
+
+#: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:13
+msgid "Health Does Not Go Above 80"
+msgstr "生命值不会超过 80"
+
+#: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:14
+msgid "Health Limit Is Not Too Low"
+msgstr "生命值上限没有过低"
+
+#: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:15
+#: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:15
+msgid "Health Takes Different Values"
+msgstr "生命值会取不同的值"
+
+#: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:20
+msgid "The health goes above 80 when we heal the character a lot. Did you set the health to 80 when that happens?"
+msgstr "当我们大量治疗角色时，health 超过了 80。发生这种情况时，你是否把 health 设为 80？"
+
+#: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:26
+msgid "The health limit is too low when we heal the character. Did you set the correct limit?"
+msgstr "治疗角色时，health 的上限太低了。你设置了正确的上限吗？"
+
+#: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:35
+msgid ""
+"When healing the character twice by 40 points, the health should go up to 60, then 80. Instead, we got %s.\n"
+"Are you using the amount parameter?"
+msgstr ""
+"当角色两次各治疗 40 点时，health 应该先升到 60，再升到 80。但实际得到的是 %s。\n"
+"你是否使用了 amount 参数？"
+
+#: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:13
+msgid "Health Reaches Zero"
+msgstr "生命值达到 0"
+
+#: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:14
+msgid "Health Does Not Go Below Zero"
+msgstr "生命值不会低于 0"
+
+#: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:20
+msgid "The health stays above 0 when we damage the character a lot. Did you set the health to 0 when that happens?"
+msgstr "当我们对角色造成大量伤害时，health 仍然高于 0。发生这种情况时，你是否把 health 设为 0？"
+
+#: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:26
+msgid "The health becomes negative if we deal 400 damage to the character. Did you set it to 0?"
+msgstr "如果我们对角色造成 400 点伤害，health 会变成负数。你是否把它设为 0？"
+
+#: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:32
+msgid ""
+"When damaging the character three times by 10 points, the health should go down to 10, then 0. Instead, we got %s.\n"
+"Are you using the amount parameter?"
+msgstr ""
+"当角色三次各受到 10 点伤害时，health 应该先降到 10，再降到 0。但实际得到的是 %s。\n"
+"你是否使用了 amount 参数？"
+
+#: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:5
+msgid "Statement 1 Is True"
+msgstr "语句 1 为真"
+
+#: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:6
+msgid "Statement 2 Is True"
+msgstr "语句 2 为真"
+
+#: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:7
+msgid "Statement 3 Is True"
+msgstr "语句 3 为真"
+
+#: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:8
+msgid "Statement 4 Is True"
+msgstr "语句 4 为真"
+
+#: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:23
+msgid "The first comparison is not correct. Did you use the right comparison?"
+msgstr "第一个比较不正确。你使用了正确的比较符号吗？"
+
+#: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:39
+msgid "The second comparison is not correct. Did you use the right comparison?"
+msgstr "第二个比较不正确。你使用了正确的比较符号吗？"
+
+#: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:55
+msgid "The third comparison is not correct. Did you use the right comparison?"
+msgstr "第三个比较不正确。你使用了正确的比较符号吗？"
+
+#: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:71
+msgid "The fourth comparison is not correct. Did you use the right comparison?"
+msgstr "第四个比较不正确。你使用了正确的比较符号吗？"
+
+#: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:11
+msgid "Addition Is Used To Increase Level"
+msgstr "使用加法提升 level"
+
+#: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:12
+msgid "Multiplication Is Used To Increase Max Health"
+msgstr "使用乘法提升 max_health"
+
+#: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:13
+msgid "Level Is The Correct Value"
+msgstr "level 的值正确"
+
+#: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:14
+msgid "Max Health Is The Correct Value"
+msgstr "max_health 的值正确"
+
+#: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:28
+msgid "It looks like level isn't increasing every level. Did you add 1 to it?"
+msgstr "看起来 level 没有每次升级都增加。你是否给它加了 1？"
+
+#: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:44
+msgid "It looks like max_health isn't increasing exponentially. Did you multiply it by a value greater than 1?"
+msgstr "看起来 max_health 没有按倍数增长。你是否把它乘以了一个大于 1 的值？"
+
+#: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:52
+msgid "Level variable's value is %s; It should be 3 after levelling up twice."
+msgstr "level 变量的值是 %s；升级两次后它应该是 3。"
+
+#: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:59
+msgid "Max health variable's value is %s; It should be 121 after levelling up twice."
+msgstr "max_health 变量的值是 %s；升级两次后它应该是 121。"
+
+#: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:28
+msgid "Multiplication Is Used To Reduce Damage Amount"
+msgstr "使用乘法减少伤害量"
+
+#: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:29
+msgid "Damage Amount Is Correct Value"
+msgstr "伤害量数值正确"
+
+#: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:36
+#: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:29
+msgid "It looks like the take_damage function is missing; did you remove it?"
+msgstr "看起来缺少 take_damage 函数；你是不是把它删掉了？"
+
+#: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:70
+msgid "It looks like amount isn't reduced by a percentage. Did you multiply it by a value less than 1?"
+msgstr "看起来 amount 没有按比例减少。你是否把它乘以了一个小于 1 的值？"
+
+#: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:76
+msgid "The character did not take half damage despite being level 3. Did you multiply the amount by 0.5 to reduce it?"
+msgstr "角色已经是 3 级，但没有受到一半伤害。你是否把 amount 乘以 0.5 来减少它？"
+
+#: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:80
+msgid "The character appears not to be taking full damage when their level is below 3. Did you use a condition to limit damage reduction to when the level is greater or equal to 3?"
+msgstr "角色等级低于 3 时似乎没有受到完整伤害。你是否使用条件，把减伤限制在 level 大于或等于 3 时？"
+
+#: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:82
+msgid "The character appears to be taking 0 damage when its level is less than 3. Did you subtract the amount to health when the level is less than 3?"
+msgstr "角色等级低于 3 时似乎受到了 0 点伤害。level 小于 3 时，你是否从 health 中减去了 amount？"
+
+#: course/lesson-16-2d-vectors/increase_scale/TestScaleIncreased.gd:11
+msgid "Use A Vector To Increase Scale"
+msgstr "使用向量增大 scale"
+
+#: course/lesson-16-2d-vectors/increase_scale/TestScaleIncreased.gd:12
+msgid "Correct Scale After 2 Levels"
+msgstr "升级 2 次后 scale 正确"
+
+#: course/lesson-16-2d-vectors/increase_scale/TestScaleIncreased.gd:35
+msgid "It looks like the scale isn't increasing by some vector. Did you add a vector to scale?"
+msgstr "看起来 scale 没有通过向量增加。你是否给 scale 加了一个向量？"
+
+#: course/lesson-16-2d-vectors/increase_scale/TestScaleIncreased.gd:45
+msgid "scale's value is %s; It should be (1.4, 1.4) after levelling up 2 times."
+msgstr "scale 的值是 %s；升级 2 次后它应该是 (1.4, 1.4)。"
+
+#: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:11
+msgid "Use Vector 2 To Reset Robot"
+msgstr "使用 Vector2 重置机器人"
+
+#: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:12
+msgid "Robot Scale Is Reset"
+msgstr "机器人 scale 已重置"
+
+#: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:13
+msgid "Robot Position Is Reset"
+msgstr "机器人 position 已重置"
+
+#: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:72
+msgid "It looks like scale or position isn't reset using a Vector2 (directly or via a Vector2 variable)."
+msgstr "看起来 scale 或 position 没有使用 Vector2 重置（直接使用或通过 Vector2 变量）。"
+
+#: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:79
+msgid "scale's value is %s; It should be (1.0, 1.0) after resetting."
+msgstr "scale 的值是 %s；重置后它应该是 (1.0, 1.0)。"
+
+#: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:86
+msgid "position's value is %s; It should be (0.0, 0.0) after resetting."
+msgstr "position 的值是 %s；重置后它应该是 (0.0, 0.0)。"
+
+#: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:11
+#: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:11
+msgid "Robot Gets To Bottom Of Board"
+msgstr "机器人到达棋盘底部"
+
+#: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:12
+msgid "Use While Loop"
+msgstr "使用 while 循环"
+
+#: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:17
+#: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:17
+msgid "The robot isn't at the bottom of the game board. Did you increase its cell.y coordinate?"
+msgstr "机器人不在游戏棋盘底部。你是否增加了它的 cell.y 坐标？"
+
+#: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:23
+msgid "Your code has no while loop. You need to use a while loop to complete this practice, even if there are other solutions!"
+msgstr "你的代码里没有 while 循环。即使还有其他解法，本练习也需要使用 while 循环完成！"
+
+#: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:12
+#: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:36
+#: course/lesson-21-strings/string_array/TestsStringArray.gd:12
+msgid "Use For Loop"
+msgstr "使用 for 循环"
+
+#: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:23
+#: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:44
+#: course/lesson-21-strings/string_array/TestsStringArray.gd:23
+#: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:40
+#: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:39
+msgid "Your code has no for loop. You need to use a for loop to complete this practice, even if there are other solutions!"
+msgstr "你的代码里没有 for 循环。即使还有其他解法，本练习也需要使用 for 循环完成！"
+
+#: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:37
+#: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:36
+msgid "Draw Three Squares"
+msgstr "绘制三个正方形"
+
+#: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:38
+#: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:37
+msgid "Squares Are All 100 By 100"
+msgstr "所有正方形都是 100 x 100"
+
+#: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:39
+#: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:39
+msgid "Shapes Are 100 Pixels Apart"
+msgstr "图形相距 100 像素"
+
+#: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:51
+#: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:45
+msgid "You drew %s squares but you need to draw 3."
+msgstr "你绘制了 %s 个正方形，但需要绘制 3 个。"
+
+#: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:67
+#: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:53
+msgid "Shape3D number %s is not a square of size 100 by 100."
+msgstr "第 %s 个 Shape3D 不是 100 x 100 的正方形。"
+
+#: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:74
+#: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:71
+msgid "There are fewer than 3 shapes, we can't test if shapes are 100 pixels apart."
+msgstr "图形少于 3 个，无法测试它们是否相距 100 像素。"
+
+#: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:81
+#: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:78
+msgid "Shapes are not separated by 100 pixels on the X axis."
+msgstr "图形在 X 轴上没有相隔 100 像素。"
+
+#: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:15
+msgid "Path Is Contiguous"
+msgstr "路径是连续的"
+
+#: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:16
+msgid "Turtle Reaches The Robot"
+msgstr "海龟到达机器人"
+
+#: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:17
+msgid "Path Does Not Hit Obstacles"
+msgstr "路径没有碰到障碍物"
+
+#: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:22
+msgid "No points found in variable turtle_path. Did you write Vector2 coordinates in the variable's array?"
+msgstr "turtle_path 变量中没有找到点。你是否在变量数组里写入了 Vector2 坐标？"
+
+#: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:27
+msgid "We found at least two points that are not next to one another. Did you forget some coordinates, or did you try to move the turtle diagonally?"
+msgstr "我们发现至少有两个点并不相邻。你是否漏掉了一些坐标，或者尝试让海龟斜向移动？"
+
+#: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:36
+msgid "The last point should be at the robot's coordinates, %s, but it is %s instead."
+msgstr "最后一个点应该在机器人的坐标 %s，但实际是 %s。"
+
+#: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:45
+msgid "The turtle hit a rock at coordinates %s. You need to change its path."
+msgstr "海龟在坐标 %s 处撞到了岩石。你需要修改它的路径。"
+
+#: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:13
+msgid "All Units Are Selected"
+msgstr "所有单位都被选中"
+
+#: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:14
+msgid "Only Units Are Selected"
+msgstr "只选中了单位"
+
+#: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:20
+msgid "Unit in cell %s not selected."
+msgstr "格子 %s 中的单位没有被选中。"
+
+#: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:27
+msgid "Trying to select a cell that doesn't contain a unit: %s."
+msgstr "尝试选择不包含单位的格子：%s。"
+
+#: course/lesson-2-your-first-error/first-error/TestsFixError.gd:4
+msgid "Remove Errors"
+msgstr "移除错误"
+
+#: course/lesson-2-your-first-error/first-error/TestsFixError.gd:10
+msgid "There's still a comment in your code. You need to remove the comment sign (#)."
+msgstr "你的代码中仍然有注释。你需要移除注释符号（#）。"
+
+#: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:37
+msgid "Rectangles Have The Correct Size"
+msgstr "矩形尺寸正确"
+
+#: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:38
+msgid "Rectangles Do Not Overlap"
+msgstr "矩形没有重叠"
+
+#: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:43
+msgid "We expected 4 polygons, but you drew %s instead."
+msgstr "我们期望有 4 个多边形，但你绘制了 %s 个。"
+
+#: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:47
+msgid "At least one of the rectangles does not have the expected size."
+msgstr "至少有一个矩形的尺寸不符合预期。"
+
+#: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:58
+msgid "At least two drawn shape intersect. Did you pass arguments big enough to the jump() function?"
+msgstr "至少有两个绘制出的图形相交。你传给 jump() 函数的参数是否足够大？"
+
+#: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:17
+msgid "Robot Moves Along Blue Path"
+msgstr "机器人沿蓝色路径移动"
+
+#: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:18
+msgid "Code Uses Move To"
+msgstr "代码使用 move_to"
+
+#: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:23
+msgid "The robot's path changed. Did you change the robot_path array?"
+msgstr "机器人的路径变了。你是否修改了 robot_path 数组？"
+
+#: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:26
+msgid "The robot didn't move at all. Did you call robot.move_to()?"
+msgstr "机器人完全没有移动。你是否调用了 robot.move_to()？"
+
+#: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:31
+msgid "The robot moved fewer times than it should have. Did you use a loop and move once for each point in the robot_path array?"
+msgstr "机器人的移动次数少于应有次数。你是否使用循环，并为 robot_path 数组中的每个点移动一次？"
+
+#: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:38
+msgid "The robot's movement path doesn't match the robot_path array. They should be the same."
+msgstr "机器人的移动路径与 robot_path 数组不匹配。它们应该相同。"
+
+#: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:44
+msgid "We found no call to the robot's move_to() function. Did you forget to call it?"
+msgstr "我们没有找到对机器人 move_to() 函数的调用。你是不是忘了调用它？"
+
+#: course/lesson-21-strings/string_array/TestsStringArray.gd:13
+msgid "Robot Combo Is Correct"
+msgstr "机器人连招正确"
+
+#: course/lesson-21-strings/string_array/TestsStringArray.gd:20
+msgid "The run function is missing; did you remove it?"
+msgstr "缺少 run 函数；你是不是把它删掉了？"
+
+#: course/lesson-21-strings/string_array/TestsStringArray.gd:34
+msgid "Your code does not play any animations. Did you remember to call play_animation() in your for loop?"
+msgstr "你的代码没有播放任何动画。你是否记得在 for 循环中调用 play_animation()？"
+
+#: course/lesson-21-strings/string_array/TestsStringArray.gd:48
+msgid "It seems you're passing the entire array of combos instead of a single animation name at a time."
+msgstr "看起来你传入了整个 combo 数组，而不是每次传入一个动画名称。"
+
+#: course/lesson-21-strings/string_array/TestsStringArray.gd:63
+msgid "Your code does not use the iterator. Did you remember to call play_animation(%s) in your for loop?"
+msgstr "你的代码没有使用迭代变量。你是否记得在 for 循环中调用 play_animation(%s)？"
+
+#: course/lesson-21-strings/string_array/TestsStringArray.gd:85
+msgid "The combo isn't correct. Did you use the right actions in the right order?"
+msgstr "combo 不正确。你是否按正确顺序使用了正确动作？"
+
+#: course/lesson-21-strings/string_error/TestsStringError.gd:17
+msgid "Robot Name Is A String"
+msgstr "robot_name 是字符串"
+
+#: course/lesson-21-strings/string_error/TestsStringError.gd:22
+msgid "The robot_name variable doesn't exist."
+msgstr "robot_name 变量不存在。"
+
+#: course/lesson-21-strings/string_error/TestsStringError.gd:26
+msgid "The robot_name variable is set to 0. Did you change its value?"
+msgstr "robot_name 变量被设为 0。你是否修改了它的值？"
+
+#: course/lesson-21-strings/string_error/TestsStringError.gd:28
+msgid "The robot_name isn't a string. Did you add quotes around the value?"
+msgstr "robot_name 不是字符串。你是否在值的两边加了引号？"
+
+#: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:16
+msgid "Function Maps Cell To World Coordinates"
+msgstr "函数将格子映射到世界坐标"
+
+#: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:21
+msgid "Function convert_to_world_coordinates() does not exist. Did you make a typo or not define it?"
+msgstr "convert_to_world_coordinates() 函数不存在。你是否拼错了，或者没有定义它？"
+
+#: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:24
+msgid "We didn't find any \"return\" keyword in your code. Did you forget to return the value from the convert_to_world_coordinates() function?"
+msgstr "我们没有在你的代码中找到任何 \"return\" 关键字。你是否忘了从 convert_to_world_coordinates() 函数返回值？"
+
+#: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:30
+msgid "When converting cell %s to world coordinates, we got %s, but we expected %s."
+msgstr "将格子 %s 转换为世界坐标时，我们得到了 %s，但期望是 %s。"
+
+#: course/lesson-22-functions-return-values/visuals/grid_demo/GridDemo.gd:35
+#: course/lesson-22-functions-return-values/visuals/grid_demo/GridDemo.gd:65
+msgid "Hover over a cell to see its pixel position"
+msgstr "将鼠标悬停在格子上查看其像素位置"
+
+#: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:11
+msgid "Used Pop Front"
+msgstr "使用了 pop_front"
+
+#: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:12
+msgid "Used Append"
+msgstr "使用了 append"
+
+#: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:13
+msgid "Completed Orders Contain All Elements"
+msgstr "completed_orders 包含所有元素"
+
+#: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:18
+msgid "We found no call to the pop_front() function. Did you forget to call it?"
+msgstr "我们没有找到对 pop_front() 函数的调用。你是不是忘了调用它？"
+
+#: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:24
+msgid "We found no call to the append() function. Did you forget to call it?"
+msgstr "我们没有找到对 append() 函数的调用。你是不是忘了调用它？"
+
+#: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:32
+msgid "the completed_orders array is empty. Are you sure you appended the elements?"
+msgstr "completed_orders 数组是空的。你确定追加了这些元素吗？"
+
+#: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:40
+msgid "we were expecting %s, but got %s instead"
+msgstr "我们期望得到 %s，但实际得到的是 %s"
+
+#: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:10
+msgid "Used Pop Back"
+msgstr "使用了 pop_back"
+
+#: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:11
+msgid "Used While Loop"
+msgstr "使用了 while 循环"
+
+#: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:12
+msgid "Crates Array Is Empty"
+msgstr "crates 数组为空"
+
+#: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:17
+msgid "We found no call to the pop_back() function. Did you forget to call it?"
+msgstr "我们没有找到对 pop_back() 函数的调用。你是不是忘了调用它？"
+
+#: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:22
+msgid "You didn't use the while keyword"
+msgstr "你没有使用 while 关键字"
+
+#: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:29
+msgid "The crate array is not empty"
+msgstr "crate 数组不是空的"
+
+#: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:27
+msgid "First Track Is Well Positioned"
+msgstr "第一段轨道位置正确"
+
+#: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:28
+msgid "Second Track Is Well Positioned"
+msgstr "第二段轨道位置正确"
+
+#: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:29
+msgid "Third Track Is Well Positioned"
+msgstr "第三段轨道位置正确"
+
+#: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:30
+msgid "All Other Tracks Are Aligned To Grid"
+msgstr "所有其他轨道都对齐到网格"
+
+#: course/lesson-24-access-array-indices/find-crystals/TestFindCrystals.gd:15
+msgid "Correct Items Have Been Picked"
+msgstr "拾取了正确的物品"
+
+#: course/lesson-24-access-array-indices/find-crystals/TestFindCrystals.gd:16
+msgid "Picked Correct Item Amount"
+msgstr "拾取的物品数量正确"
+
+#: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:16
+msgid "Add Item Function Works As Intended"
+msgstr "add_item 函数按预期工作"
+
+#: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:17
+msgid "Add Item Function Uses Addition"
+msgstr "add_item 函数使用加法"
+
+#: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:30
+msgid "The amount of items isn't correct. Does each key have the correct value?"
+msgstr "物品数量不正确。每个键是否都有正确的值？"
+
+#: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:17
+msgid "Inventory Has Correct Keys"
+msgstr "inventory 包含正确的键"
+
+#: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:18
+msgid "Inventory Has Correct Values"
+msgstr "inventory 包含正确的值"
+
+#: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:26
+msgid "The amount of items is not as expected. The inventory should have %s items but your inventory has %s."
+msgstr "物品数量不符合预期。inventory 应该有 %s 个物品，但你的 inventory 有 %s 个。"
+
+#: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:29
+msgid "Are you missing any items?"
+msgstr "你是否漏掉了某些物品？"
+
+#: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:36
+#: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:54
+msgid "The inventory doesn't contain all the required items. Make sure you have '%s' as keys in your inventory dictionary."
+msgstr "inventory 没有包含所有必需物品。请确保你的 inventory 字典中有 \"%s\" 作为键。"
+
+#: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:59
+msgid "The values for one or more items aren't correct. You need %s healing hearts, %s gems, and %s sword."
+msgstr "一个或多个物品的值不正确。你需要 %s 个治疗之心、%s 个宝石和 %s 把剑。"
+
+#: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:11
+msgid "All Items Are Displayed"
+msgstr "所有物品都已显示"
+
+#: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:12
+#: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:12
+msgid "Code Uses A For Loop"
+msgstr "代码使用 for 循环"
+
+#: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:26
+msgid "The displayed items do not match the inventory variable's content. Did you call the display_item() function for each item in the inventory?"
+msgstr "显示的物品与 inventory 变量的内容不匹配。你是否为 inventory 中的每个物品调用了 display_item() 函数？"
+
+#: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:11
+msgid "All Units Are Displayed"
+msgstr "所有单位都已显示"
+
+#: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:26
+msgid "The displayed units do not match the units variable's content. Did you call the place_unit() function for each unit in the units dictionary?"
+msgstr "显示的单位与 units 变量的内容不匹配。你是否为 units 字典中的每个单位调用了 place_unit() 函数？"
+
+#: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:11
+msgid "Displayed Energy Matches Energy Value"
+msgstr "显示的能量与 energy 值匹配"
+
+#: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:17
+msgid "The energy variable is not an int anymore. Did you change the energy value?"
+msgstr "energy 变量不再是 int。你是否修改了 energy 的值？"
+
+#: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:21
+msgid "The value of the energy variable does not match the displayed text. Did you call the str() function?"
+msgstr "energy 变量的值与显示文本不匹配。你是否调用了 str() 函数？"
+
+#: course/lesson-27-value-types/player-input/TestPlayerInput.gd:13
+msgid "Item Count Is Int"
+msgstr "item_count 是 int"
+
+#: course/lesson-27-value-types/player-input/TestPlayerInput.gd:14
+msgid "Item Count Matches Player Input"
+msgstr "item_count 与玩家输入匹配"
+
+#: course/lesson-27-value-types/player-input/TestPlayerInput.gd:19
+msgid "Item count is not of type int. Did you use the int() function to convert the player_input value?"
+msgstr "item_count 不是 int 类型。你是否使用 int() 函数转换了 player_input 的值？"
+
+#: course/lesson-27-value-types/player-input/TestPlayerInput.gd:27
+msgid "Item count is not of type int. We can't compare it to the player_input value."
+msgstr "item_count 不是 int 类型。我们无法将它与 player_input 的值比较。"
+
+#: course/lesson-27-value-types/player-input/TestPlayerInput.gd:31
+msgid "Player input is not of its original type anymore. Did you change its value?"
+msgstr "player_input 不再是原来的类型。你是否修改了它的值？"
+
+#: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:42
+msgid "Vector Has Correct Hint"
+msgstr "vector 的类型提示正确"
+
+#: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:43
+msgid "Text Has Correct Hint"
+msgstr "text 的类型提示正确"
+
+#: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:44
+msgid "Whole Number Has Correct Hint"
+msgstr "whole_number 的类型提示正确"
+
+#: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:45
+msgid "Decimal Number Has Correct Hint"
+msgstr "decimal_number 的类型提示正确"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:80
+msgid "Whole Number Has Correct Value"
+msgstr "whole_number 的值正确"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:81
+msgid "Text Has Correct Value"
+msgstr "text 的值正确"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:82
+msgid "Vector Has Correct Value"
+msgstr "vector 的值正确"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:83
+msgid "Decimal Number Has Correct Value"
+msgstr "decimal_number 的值正确"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:88
+msgid "It looks like you changed the type hint of 'whole_number'. The type should stay 'int'. Only change the value after the '=' sign."
+msgstr "看起来你修改了 whole_number 的类型提示。类型应该保持为 int。只修改 = 号后面的值。"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:90
+msgid "The value of 'whole_number' does not match its type hint (int). Change the value after '=' to a whole number with no decimal point, for example: 4"
+msgstr "whole_number 的值与它的类型提示（int）不匹配。把 = 后面的值改成不带小数点的整数，例如：4。"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:96
+msgid "It looks like you changed the type hint of 'text'. The type should stay 'String'. Only change the value after the '=' sign."
+msgstr "看起来你修改了 text 的类型提示。类型应该保持为 String。只修改 = 号后面的值。"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:98
+msgid "The value of 'text' does not match its type hint (String). Change the value after '=' to a text string surrounded by quotes, for example: \"Hello, world!\""
+msgstr "text 的值与它的类型提示（String）不匹配。把 = 后面的值改成用引号包起来的文本字符串，例如：\"Hello, world!\"。"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:104
+msgid "It looks like you changed the type hint of 'vector'. The type should stay 'Vector2'. Only change the value after the '=' sign."
+msgstr "看起来你修改了 vector 的类型提示。类型应该保持为 Vector2。只修改 = 号后面的值。"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:106
+msgid "The value of 'vector' does not match its type hint (Vector2). Change the value after '=' to a Vector2, for example: Vector2(1, 1)"
+msgstr "vector 的值与它的类型提示（Vector2）不匹配。把 = 后面的值改成 Vector2，例如：Vector2(1, 1)。"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:112
+msgid "It looks like you changed the type hint of 'decimal_number'. The type should stay 'float'. Only change the value after the '=' sign."
+msgstr "看起来你修改了 decimal_number 的类型提示。类型应该保持为 float。只修改 = 号后面的值。"
+
+#: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:114
+msgid "The value of 'decimal_number' does not match its type hint (float). Change the value after '=' to a decimal number with a decimal point, for example: 3.14"
+msgstr "decimal_number 的值与它的类型提示（float）不匹配。把 = 后面的值改成带小数点的小数，例如：3.14。"
+
+#: course/lesson-3-standing-on-shoulders-of-giants/make-upright/TestsMakeRobotUpright.gd:6
+msgid "Character Is Upright"
+msgstr "角色保持直立"
+
+#: course/lesson-3-standing-on-shoulders-of-giants/make-upright/TestsMakeRobotUpright.gd:12
+msgid "The robot is turned counter-clockwise! Did you turn it less than 0.5 radians?"
+msgstr "机器人逆时针转了！你是否让它旋转少于 0.5 弧度？"
+
+#: course/lesson-3-standing-on-shoulders-of-giants/make-upright/TestsMakeRobotUpright.gd:14
+msgid "The robot is turned too far clockwise! Did you turn it more than 0.5 radians?"
+msgstr "机器人顺时针转得太多了！你是否让它旋转超过 0.5 弧度？"
+
+#: course/lesson-3-standing-on-shoulders-of-giants/make-visible/TestsMakeCharacterVisible.gd:5
+msgid "Character Is Visible"
+msgstr "角色可见"
+
+#: course/lesson-3-standing-on-shoulders-of-giants/make-visible/TestsMakeCharacterVisible.gd:11
+msgid "The character is still invisible! Did you call the show() function?"
+msgstr "角色仍然不可见！你是否调用了 show() 函数？"
+
+#: course/lesson-4-drawing-a-rectangle/drawing_bigger_rectangle/TestsDrawingBiggerRectangle.gd:11
+msgid "Draw Rectangle Of 220 By 260"
+msgstr "绘制 220 x 260 的矩形"
+
+#: course/lesson-4-drawing-a-rectangle/drawing_bigger_rectangle/TestsDrawingBiggerRectangle.gd:18
+#: course/lesson-4-drawing-a-rectangle/drawing_rectangle/TestsDrawingRectangle.gd:18
+#: course/lesson-4-drawing-a-rectangle/turning_right/TestsTurningRight.gd:18
+msgid "Nothing drawn. Did you call move_forward()?"
+msgstr "没有绘制任何内容。你是否调用了 move_forward()？"
+
+#: course/lesson-4-drawing-a-rectangle/drawing_bigger_rectangle/TestsDrawingBiggerRectangle.gd:28
+msgid "The drawn shape is not a rectangle with a width of 220 and a length of 260."
+msgstr "绘制出的图形不是宽 220、长 260 的矩形。"
+
+#: course/lesson-4-drawing-a-rectangle/drawing_rectangle/TestsDrawingRectangle.gd:11
+msgid "Draw Rectangle Of 200 By 120"
+msgstr "绘制 200 x 120 的矩形"
+
+#: course/lesson-4-drawing-a-rectangle/drawing_rectangle/TestsDrawingRectangle.gd:28
+msgid "The drawn shape is not a rectangle with a width of 200 and a length of 120."
+msgstr "绘制出的图形不是宽 200、长 120 的矩形。"
+
+#: course/lesson-4-drawing-a-rectangle/turning_right/TestsTurningRight.gd:11
+msgid "Draw Corner Of 200 By 200"
+msgstr "绘制 200 x 200 的拐角"
+
+#: course/lesson-4-drawing-a-rectangle/turning_right/TestsTurningRight.gd:28
+msgid "The drawn shape is not a corner connected by two lines of length 200."
+msgstr "绘制出的图形不是由两条长度为 200 的线连接成的拐角。"
+
+#: course/lesson-5-your-first-function/TestsDrawingSquare.gd:11
+msgid "Draw Square Of 200 Pixels"
+msgstr "绘制 200 像素的正方形"
+
+#: course/lesson-5-your-first-function/TestsDrawingSquare.gd:18
+msgid "Nothing drawn. Did you not call move_forward()?"
+msgstr "没有绘制任何内容。你是不是没有调用 move_forward()？"
+
+#: course/lesson-5-your-first-function/TestsDrawingSquare.gd:28
+msgid "The drawn shape is not a square of length 200 pixels."
+msgstr "绘制出的图形不是边长 200 像素的正方形。"
+
+#: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:13
+msgid "Draw Three Squares Of 200 Pixels"
+msgstr "绘制三个 200 像素的正方形"
+
+#: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:20
+msgid "Nothing drawn. Did you not call draw_square()?"
+msgstr "没有绘制任何内容。你是不是没有调用 draw_square()？"
+
+#: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:24
+msgid "You only drew one square. You need to draw three."
+msgstr "你只绘制了一个正方形。你需要绘制三个。"
+
+#: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:26
+msgid "You need to draw three squares."
+msgstr "你需要绘制三个正方形。"
+
+#: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:29
+#: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:31
+msgid "You drew more than three squares. You need to draw only three!"
+msgstr "你绘制了超过三个正方形。你只需要绘制三个！"
+
+#: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:39
+msgid "Shape3D number %s has too few corners! Did you change the draw_square() function?"
+msgstr "第 %s 个 Shape3D 的角太少了！你是否修改了 draw_square() 函数？"
+
+#: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:44
+msgid "Shape3D number %s has too many corners! Did you change the draw_square() function?"
+msgstr "第 %s 个 Shape3D 的角太多了！你是否修改了 draw_square() 函数？"
+
+#: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:55
+msgid "Shape3D number %s is not a square of length 200 pixels. Did you change the draw_square() function?"
+msgstr "第 %s 个 Shape3D 不是边长 200 像素的正方形。你是否修改了 draw_square() 函数？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:16
+msgid "Draw Corners Of Varying Lengths"
+msgstr "绘制不同长度的拐角"
+
+#: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:23
+#: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:22
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:28
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:43
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:54
+msgid "The turtle did not draw anything. Make sure your function calls move_forward(length) to move the turtle."
+msgstr "海龟没有绘制任何内容。请确保你的函数调用 move_forward(length) 来移动海龟。"
+
+#: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:30
+#: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:29
+msgid "The drawn shape has too many points. Did you call move_forward() more than 2 times?"
+msgstr "绘制出的图形点太多了。你是否调用 move_forward() 超过 2 次？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:32
+#: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:31
+msgid "The drawn shape has too few points. Did you call move_forward() less than 2 times?"
+msgstr "绘制出的图形点太少了。你是否调用 move_forward() 少于 2 次？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:34
+msgid "The drawn shape doesn't have the expected size. Did you use the length parameter?"
+msgstr "绘制出的图形尺寸不符合预期。你是否使用了 length 参数？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:15
+msgid "Draw Corners Of Varying Sizes And Angles"
+msgstr "绘制不同尺寸和角度的拐角"
+
+#: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:34
+msgid "The drawn corner doesn't match the expected corner. Are you not using the angle parameter in your code?"
+msgstr "绘制出的拐角与预期不符。你的代码中是否没有使用 angle 参数？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:22
+msgid "Draw Rectangles Of Varying Sizes"
+msgstr "绘制不同尺寸的矩形"
+
+#: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:29
+msgid "The turtle did not draw anything. Make sure your function calls move_forward() with the length and height parameters."
+msgstr "海龟没有绘制任何内容。请确保你的函数用 length 和 height 参数调用 move_forward()。"
+
+#: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:40
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:61
+msgid "The drawn shape has too many points. Did you call move_forward() more than 4 times?"
+msgstr "绘制出的图形点太多了。你是否调用 move_forward() 超过 4 次？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:42
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:65
+msgid "The drawn shape has too few points. Did you call move_forward() less than 4 times?"
+msgstr "绘制出的图形点太少了。你是否调用 move_forward() 少于 4 次？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:45
+msgid "The length and height are inverted. Did you swap the length and height function arguments?"
+msgstr "length 和 height 反了。你是否交换了函数参数 length 和 height？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:47
+#: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:34
+msgid "The drawn shapes don't have the expected length and height. Did you forget to use the length and height parameter?"
+msgstr "绘制出的图形没有预期的 length 和 height。你是否忘了使用 length 和 height 参数？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:21
+msgid "Turtle Ends Facing Towards The Right"
+msgstr "海龟结束时朝向右侧"
+
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:22
+msgid "Turtle Starts Each Square Facing Towards The Right"
+msgstr "海龟开始绘制每个正方形时朝向右侧"
+
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:23
+msgid "Draw Squares Of Varying Sizes"
+msgstr "绘制不同尺寸的正方形"
+
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:37
+msgid "The turtle should turn four times to draw a square so that it always starts drawing the squares in the same direction. Did you call turn_right() four times?"
+msgstr "海龟应该转向四次来绘制一个正方形，这样它每次开始画正方形时都朝同一方向。你是否调用了四次 turn_right()？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:45
+msgid "The turtle should be facing towards the right to draw squares in the same direction every time. Did you call turn_right(90) four times in your function?"
+msgstr "海龟应该朝向右侧，这样每次都能按同一方向绘制正方形。你是否在函数中调用了四次 turn_right(90)？"
+
+#: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:69
+msgid "The shape is not a square or not turned in the expected direction. Did you use 90 degree angles when calling turn_right()?"
+msgstr "图形不是正方形，或没有转到预期方向。调用 turn_right() 时，你是否使用了 90 度角？"
+
+#: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:12
+msgid "Rectangle Starts At 120 By 100"
+msgstr "矩形从 120 x 100 开始"
+
+#: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:13
+msgid "Rectangle Size Is 200 By 120"
+msgstr "矩形尺寸为 200 x 120"
+
+#: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:20
+#: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:30
+msgid "We didn't find any drawn rectangles. Did you forget to call draw_rectangle()?"
+msgstr "我们没有找到任何绘制出的矩形。你是不是忘了调用 draw_rectangle()？"
+
+#: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:23
+msgid "The rectangle doesn't start at position (120, 100). Did you not set the position right?"
+msgstr "矩形不是从位置 (120, 100) 开始。你是否没有正确设置 position？"
+
+#: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:38
+msgid "First Shape Is At 100 By 100"
+msgstr "第一个图形位于 100 x 100"
+
+#: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:61
+msgid "No shape drawn. Did you forget to call draw_rectangle()?"
+msgstr "没有绘制任何图形。你是不是忘了调用 draw_rectangle()？"
+
+#: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:64
+msgid "The first square should be drawn at (100, 100). Instead, you drew it at %s."
+msgstr "第一个正方形应该绘制在 (100, 100)。但你把它绘制在了 %s。"
+
+#: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:15
+msgid "Has Health Variable"
+msgstr "存在 health 变量"
+
+#: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:16
+msgid "Health Has Value Of 100"
+msgstr "health 的值为 100"
+
+#: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:21
+msgid "The health variable doesn't exist. Did you define it with the var keyword?"
+msgstr "health 变量不存在。你是否用 var 关键字定义了它？"
+
+#: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:27
+msgid "Health variable doesn't exist, can't test if it has a value of 100."
+msgstr "health 变量不存在，无法测试它的值是否为 100。"
+
+#: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:31
+msgid "Health's value is a text string. It should be a number. You need to remove quotes around the value."
+msgstr "health 的值是文本字符串。它应该是数字。你需要移除值两边的引号。"
+
+#: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:33
+msgid "Health's value should be a whole number. Instead it's a %s."
+msgstr "health 的值应该是整数。但现在它是 %s。"
+
+#: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:36
+msgid "Health variable's value is %s; It should be 100."
+msgstr "health 变量的值是 %s；它应该是 100。"
+
+#: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:11
+msgid "Robot Heals The Right Amount"
+msgstr "机器人恢复了正确的生命值"
+
+#: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:12
+msgid "Heal Function Uses Addition"
+msgstr "heal 函数使用加法"
+
+#: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:17
+msgid "The robot's health decreased instead of increasing. Did you add the amount to health?"
+msgstr "机器人的 health 减少了，而不是增加。你是否把 amount 加到了 health 上？"
+
+#: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:20
+msgid "The robot didn't heal as expected. It has %s, but it should have 100 health."
+msgstr "机器人没有按预期恢复生命值。它现在是 %s，但应该有 100 点 health。"
+
+#: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:29
+msgid "It doesn't look like you're adding anything to health."
+msgstr "看起来你没有给 health 加上任何东西。"
+
+#: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:13
+msgid "Robot Takes The Right Amount Of Damage"
+msgstr "机器人受到正确数量的伤害"
+
+#: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:14
+msgid "Subtract Amount From Health"
+msgstr "从 health 中减去 amount"
+
+#: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:19
+msgid "The health goes above 100 when we damage the robot. Did you subract amount from health?"
+msgstr "当我们伤害机器人时，health 超过了 100。你是否从 health 中减去了 amount？"
+
+#: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:22
+msgid "The robot didn't take as much damage as expected. It has %s health, but it should have 50 health after taking damage."
+msgstr "机器人受到的伤害不符合预期。它有 %s 点 health，但受到伤害后应该有 50 点 health。"
+
+#: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:51
+msgid "It doesn't look like you're subtracting amount from health."
+msgstr "看起来你没有从 health 中减去 amount。"
+
+#: ui/UILesson.gd:221
+msgid "Learn More"
+msgstr "了解更多"
+
+#: ui/UILesson.gd:267
+msgid ""
+"\n"
+"[hr]\n"
+""
+msgstr ""
+"\n"
+"[hr]\n"
+""
+
+#: ui/UINavigator.gd:375
+msgid "(no previous history)"
+msgstr "（没有更早的历史）"
+
+#: ui/UIPractice.gd:166
+msgid "Hint %s"
+msgstr "提示 %s"
+
+#: ui/UIPractice.gd:279
+msgid "Validating Your Code..."
+msgstr "正在校验你的代码..."
+
+#: ui/UIPractice.gd:331
+msgid "The function `%s` calls itself, this creates an infinite loop"
+msgstr "函数 `%s` 调用自身，这造成了一个无限循环"
+
+#: ui/UIPractice.gd:342
+msgid "You have a while loop that runs forever (while true) without a break statement. This will freeze the app."
+msgstr "你的 while 循环会无限运行（while true），且没有 break 语句。这将导致应用程序卡死。"
+
+#: ui/UIPractice.gd:384
+msgid "Running Your Code..."
+msgstr "正在运行你的代码..."
+
+#: ui/UIPractice.gd:414
+msgid "There is a division by zero in your code. You cannot divide by zero in code. Please ensure you have no \"/ 0\" or \"% 0\" in your code."
+msgstr "你的代码中存在除以0的情况。你不能在代码中除以0。请确保你的代码中没有“/ 0”或“% 0”。"
+
+#: ui/UIPractice.gd:459
+msgid "Running Tests..."
+msgstr "正在运行测试..."
+
+#: ui/components/BreadCrumbs.gd:98
+msgid "•"
+msgstr "•"
+
+#: ui/screens/course_outliner/CourseLessonDetails.gd:67
+msgid "100%"
+msgstr "100%"
+
+#: ui/screens/course_outliner/CourseLessonDetails.gd:97
+msgid "Open Lesson"
+msgstr "打开课程"
+
+#: ui/screens/course_outliner/CourseLessonDetails.gd:99
+msgid "Continue Lesson"
+msgstr "继续课程"
+
+#: ui/screens/lesson/quizzes/UIQuizChoice.gd:28
+msgid "(select all that apply)"
+msgstr "（多选）"
+
+#: ui/screens/lesson/quizzes/UIQuizInputField.gd:31
+msgid "You need to type a whole number for this answer. Example: 42"
+msgstr "回答中应输入整数。例如：42"
+
+#: ui/screens/lesson/quizzes/UIQuizInputField.gd:35
+msgid "You need to type a decimal for this answer. Use a \".\" to separate the decimal part. Example: 3.14"
+msgstr "回答中应输入小数。请使用“.”分隔小数部分。例如：3.14"
+
+#: ui/screens/practice/PracticeInfoPanel.gd:144
+msgid "Method descriptions"
+msgstr "方法说明"
+
+#: ui/screens/practice/PracticeInfoPanel.gd:160
+msgid "Property descriptions"
+msgstr "属性说明"
+
+#: ui/screens/practice/PracticeInfoPanel.gd:188
+msgid "You've completed this practice before."
+msgstr "你之前已经完成过这个练习。"
+
+#: ui/screens/practice/PracticeInfoPanel.gd:192
+msgid ""
+"You've used the provided solution.\n"
+"This practice will not count towards your course progress."
+msgstr ""
+"你使用了提供的答案。\n"
+"这个练习不会计入你的课程进度。"
+
+#: ui/screens/welcome_screen/WelcomeScreen.gd:53
+msgid "CONTINUE"
+msgstr "继续"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected \":\" after \")\"."
+msgstr "应在“)”后添加“:”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected \":\" after \"if\" condition."
+msgstr "应在 if 条件后添加“:”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected \":\" after \"elif\" condition."
+msgstr "应在 elif 条件后添加“:”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected \":\" after \"for\" condition."
+msgstr "应在 for 条件后添加“:”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected \":\" after \"while\" condition."
+msgstr "应在 while 条件后添加“:”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected \":\" after \"else\"."
+msgstr "应在 else 后添加“:”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected \":\" after \"match\" expression."
+msgstr "应在 match 表达式后添加“:”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected an indented block after \"%s\"."
+msgstr "应在“%s”后添加缩进代码块。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Unexpected closing \"%s\"."
+msgstr "多出了结束符“%s”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Unterminated string. Add a matching closing quote."
+msgstr "字符串没有结束。请添加匹配的结束引号。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected closing \"%s\" for \"%s\"."
+msgstr "应添加结束符“%s”来匹配“%s”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Could not find type \"%s\" in the current scope."
+msgstr "在当前作用域中找不到类型“%s”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Cannot assign a value of type %s to variable \"%s\" with specified type %s."
+msgstr "不能把 %s 类型的值赋给变量“%s”，它被指定为 %s 类型。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected variable name after \"var\"."
+msgstr "应在 var 后填写变量名。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected function name after \"func\"."
+msgstr "应在 func 后填写函数名。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected type after \":\"."
+msgstr "应在“:”后填写类型。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected type after \"->\"."
+msgstr "应在“->”后填写返回值类型。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected an expression after \"=\"."
+msgstr "应在“=”后填写表达式。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected expression after \"%s\" operator."
+msgstr "应在“%s”运算符后填写表达式。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected identifier after \".\" for attribute access."
+msgstr "应在“.”后填写要访问的属性名。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Unsupported punctuation \"%s\". Use \"%s\" instead."
+msgstr "不支持标点“%s”。请改用“%s”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "The name \"%s\" is already declared in this scope."
+msgstr "名称“%s”已经在这个作用域中声明过了。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Use \"==\" to compare values in a condition. A single \"=\" assigns a value."
+msgstr "在条件中比较值时请使用“==”。单个“=”表示赋值。"
+
+#: script_checking/OfflineScriptVerifier.gd
+msgid "Expected \"in\" in the for loop."
+msgstr "for 循环中应包含“in”。"
+
+#: script_checking/OfflineScriptVerifier.gd
+#: ui/UIPractice.gd
+msgid "The script did not pass Godot 4.7's compiler check, but this app could not identify a more specific error."
+msgstr "脚本没有通过 Godot 4.7 的编译检查，但本应用无法识别出更具体的错误。"
+
+msgid "Learn to Code From Zero with Godot"
+msgstr "从零开始用 Godot 学编程"
