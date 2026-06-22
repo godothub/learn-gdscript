@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://dv75jelni1tfm"]
+
+[ext_resource type="Script" uid="uid://d3c1n7exwgktd" path="res://ui/components/RunnableCodeExample.gd" id="2"]
+[ext_resource type="StyleBox" uid="uid://mwom5rn8eg38" path="res://ui/theme/styles/textedit_stylebox.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://dy4ecyn2lrwnr" path="res://ui/theme/styles/runnable_example_panel_outline.tres" id="5"]
+[ext_resource type="StyleBox" uid="uid://db7lq6jykr8mv" path="res://ui/theme/styles/button_outline_normal.tres" id="6"]
+[ext_resource type="StyleBox" uid="uid://c7bk0wc64qlj" path="res://ui/theme/styles/button_outline_hover.tres" id="7"]
+[ext_resource type="StyleBox" uid="uid://drhljwrco26nw" path="res://ui/theme/styles/button_outline_pressed.tres" id="8"]
+[ext_resource type="StyleBox" uid="uid://d3mj05isb1in5" path="res://ui/theme/styles/button_outline_normal_muted.tres" id="9"]
+[ext_resource type="StyleBox" uid="uid://dqjefokkap50q" path="res://ui/theme/styles/button_outline_focus.tres" id="10"]
+[ext_resource type="CodeHighlighter" uid="uid://bwq3n4u078x4s" path="res://ui/theme/gdscript_syntax_highlighter.tres" id="10_y8wym"]
+[ext_resource type="Texture2D" uid="uid://b086kmokcu8qu" path="res://ui/assets/examples_background.svg" id="11"]
+
+[node name="RunnableCodeExample" type="HBoxContainer" unique_id=1350260712 node_paths=PackedStringArray("_gdscript_text_edit", "_run_button", "_step_button", "_reset_button", "_frame_container", "_sliders", "_buttons_container")]
+offset_right = 1030.0
+offset_bottom = 278.0
+size_flags_horizontal = 3
+script = ExtResource("2")
+_gdscript_text_edit = NodePath("GDScriptCode")
+_run_button = NodePath("Frame/HBoxContainer/RunButton")
+_step_button = NodePath("Frame/HBoxContainer/StepButton")
+_reset_button = NodePath("Frame/HBoxContainer/ResetButton")
+_frame_container = NodePath("Frame/PanelContainer")
+_sliders = NodePath("Frame/Sliders")
+_buttons_container = NodePath("Frame/HBoxContainer")
+
+[node name="Frame" type="Control" parent="." unique_id=1694077977]
+clip_contents = true
+custom_minimum_size = Vector2(240, 220)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="Frame" unique_id=209141511]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = ExtResource("5")
+
+[node name="TextureRect" type="TextureRect" parent="Frame/PanelContainer" unique_id=1998497125]
+show_behind_parent = true
+layout_mode = 2
+texture = ExtResource("11")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="Sliders" type="VBoxContainer" parent="Frame" unique_id=133529752]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 50.0
+offset_bottom = 50.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Frame" unique_id=1323725507]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -178.0
+offset_top = -52.0
+offset_right = -10.0
+offset_bottom = -12.0
+grow_horizontal = 0
+grow_vertical = 0
+focus_mode = 2
+mouse_filter = 0
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="ResetButton" type="Button" parent="Frame/HBoxContainer" unique_id=1494799076]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ButtonSmall"
+theme_override_colors/font_color = Color(0.290196, 0.294118, 0.388235, 1)
+theme_override_styles/normal = ExtResource("9")
+theme_override_styles/pressed = ExtResource("8")
+theme_override_styles/hover = ExtResource("7")
+theme_override_styles/focus = ExtResource("10")
+text = "Reset"
+
+[node name="RunButton" type="Button" parent="Frame/HBoxContainer" unique_id=1248061364]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ButtonSmall"
+theme_override_styles/normal = ExtResource("6")
+theme_override_styles/pressed = ExtResource("8")
+theme_override_styles/hover = ExtResource("7")
+theme_override_styles/focus = ExtResource("10")
+text = "run()"
+
+[node name="StepButton" type="Button" parent="Frame/HBoxContainer" unique_id=864588792]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ButtonSmall"
+theme_override_styles/normal = ExtResource("6")
+theme_override_styles/pressed = ExtResource("8")
+theme_override_styles/hover = ExtResource("7")
+theme_override_styles/focus = ExtResource("10")
+text = "step"
+
+[node name="GDScriptCode" type="CodeEdit" parent="." unique_id=175998401]
+visible = false
+custom_minimum_size = Vector2(400, 260)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/read_only = ExtResource("3")
+context_menu_enabled = false
+shortcut_keys_enabled = false
+scroll_smooth = true
+caret_blink = true
+syntax_highlighter = ExtResource("10_y8wym")
+draw_tabs = true
+draw_spaces = true
+gutters_draw_line_numbers = true
