@@ -1,0 +1,35 @@
+# Godot-specific ignores.
+
+.godot/
+.import/
+export.cfg
+build/
+*.zip
+.mono/
+data_*/
+
+# Generated translation templates.
+*.pot
+
+
+# Allow-list of project addons.
+addons/*
+!addons/color_picker_presets
+!addons/learn_pot_extractor
+
+# Local overrides.
+override.cfg
+
+
+# Build artifacts and project exports.
+build/**/
+course/**/*.lgd
+
+# Dev tools.
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+
+# Extra ignores.
