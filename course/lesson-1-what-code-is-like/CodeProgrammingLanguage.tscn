@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://2s61u0mbyah1"]
+
+[ext_resource type="CodeHighlighter" uid="uid://bwq3n4u078x4s" path="res://ui/theme/gdscript_syntax_highlighter.tres" id="2_vjl1t"]
+
+[sub_resource type="GDScript" id="GDScript_w7k52"]
+script/source = "extends CodeEdit
+
+
+func _ready() -> void:
+	CodeEditorEnhancer.enhance(self)
+	CodeEditorEnhancer.prevent_editable(self)
+"
+
+[node name="CircleCodeExample" type="CodeEdit" unique_id=1334997489]
+custom_minimum_size = Vector2(600, 300)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1264.0
+offset_bottom = -780.0
+size_flags_horizontal = 3
+text = "var random_angle_degrees = 10.0
+var max_range = 2000.0
+var max_bullet_speed = 1500.0
+
+func shoot():
+	var bullet = bullet_scene.instantiate()
+	add_child(bullet)
+	bullet.global_transform = global_transform"
+context_menu_enabled = false
+shortcut_keys_enabled = false
+selecting_enabled = false
+virtual_keyboard_show_on_focus = false
+caret_blink = true
+syntax_highlighter = ExtResource("2_vjl1t")
+draw_tabs = true
+draw_spaces = true
+gutters_draw_line_numbers = true
+script = SubResource("GDScript_w7k52")
