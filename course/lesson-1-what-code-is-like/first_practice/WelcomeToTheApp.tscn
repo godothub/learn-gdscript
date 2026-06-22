@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://buy87vf34aagp"]
+
+[ext_resource type="PackedScene" uid="uid://bwphfaq3x4gtd" path="res://course/common/Robot.tscn" id="1"]
+[ext_resource type="Script" uid="uid://b7oxim1y7p3yt" path="res://course/lesson-1-what-code-is-like/first_practice/WelcomeToTheApp.gd" id="4"]
+
+[node name="WelcomeToTheApp" unique_id=2099097581 instance=ExtResource("1")]
+script = ExtResource("4")
+
+[node name="Camera2D" type="Camera2D" parent="Pivot" parent_id_path=PackedInt32Array(827066116) index="3" unique_id=339524688]
