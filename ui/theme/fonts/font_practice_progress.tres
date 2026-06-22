@@ -1,0 +1,8 @@
+[gd_resource type="FontVariation" format=3 uid="uid://bb64gsjfaug41"]
+
+[ext_resource type="FontFile" uid="uid://cmjqx512f4wwh" path="res://ui/assets/fonts/OpenSans-Bold.ttf" id="1"]
+[ext_resource type="FontFile" uid="uid://qqya62gjsiae" path="res://ui/assets/fonts/NotoSansSC-Bold.ttf" id="3"]
+
+[resource]
+fallbacks = Array[Font]([ExtResource("3")])
+base_font = ExtResource("1")
