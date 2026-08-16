@@ -1,0 +1,189 @@
+name: Build Web
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: web-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GODOT_VERSION: 4.7.1
+  GODOT_TAG: 4.7.1-stable
+  GODOT_PATCH: .github/workflows/godot.patch
+  EM_VERSION: 4.0.11
+
+jobs:
+  editor:
+    name: Patched Linux editor
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Restore patched editor
+        id: editor-cache
+        uses: actions/cache@v6.1.0
+        with:
+          path: .cache/custom-godot/editor
+          key: custom-godot-editor-${{ runner.os }}-${{ env.GODOT_VERSION }}-${{ hashFiles('.github/workflows/godot.patch') }}
+
+      - name: Set up build tools
+        if: steps.editor-cache.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes build-essential pkg-config python3-venv
+          python3 -m venv "$RUNNER_TEMP/godot-build"
+          "$RUNNER_TEMP/godot-build/bin/pip" install scons==4.10.0
+          echo "$RUNNER_TEMP/godot-build/bin" >> "$GITHUB_PATH"
+
+      - name: Apply Learn GDScript engine patch
+        if: steps.editor-cache.outputs.cache-hit != 'true'
+        run: |
+          git clone --depth 1 --branch "$GODOT_TAG" https://github.com/godotengine/godot.git godot-source
+          git -C godot-source apply --check "$GITHUB_WORKSPACE/$GODOT_PATCH"
+          git -C godot-source apply "$GITHUB_WORKSPACE/$GODOT_PATCH"
+
+      - name: Compile patched editor
+        if: steps.editor-cache.outputs.cache-hit != 'true'
+        working-directory: godot-source
+        run: >-
+          scons platform=linuxbsd target=editor production=yes debug_symbols=no lto=none
+          x11=no wayland=no alsa=no pulseaudio=no dbus=no speechd=no udev=no
+          vulkan=no opengl3=no -j2
+
+      - name: Store patched editor
+        if: steps.editor-cache.outputs.cache-hit != 'true'
+        run: |
+          install -Dm755 godot-source/bin/godot.linuxbsd.editor.x86_64 .cache/custom-godot/editor/godot
+
+      - name: Upload patched editor
+        uses: actions/upload-artifact@v7.0.1
+        with:
+          name: custom-godot-editor
+          path: .cache/custom-godot/editor/godot
+          retention-days: 1
+
+  web-template:
+    name: Patched Web template
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Restore patched Web template
+        id: template-cache
+        uses: actions/cache@v6.1.0
+        with:
+          path: .cache/custom-godot/web
+          key: custom-godot-web-${{ runner.os }}-${{ env.GODOT_VERSION }}-${{ env.EM_VERSION }}-${{ hashFiles('.github/workflows/godot.patch') }}
+
+      - name: Set up Emscripten
+        if: steps.template-cache.outputs.cache-hit != 'true'
+        uses: emscripten-core/setup-emsdk@v16
+        with:
+          version: ${{ env.EM_VERSION }}
+          no-cache: true
+
+      - name: Set up build tools
+        if: steps.template-cache.outputs.cache-hit != 'true'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/godot-build"
+          "$RUNNER_TEMP/godot-build/bin/pip" install scons==4.10.0
+          echo "$RUNNER_TEMP/godot-build/bin" >> "$GITHUB_PATH"
+
+      - name: Apply Learn GDScript engine patch
+        if: steps.template-cache.outputs.cache-hit != 'true'
+        run: |
+          git clone --depth 1 --branch "$GODOT_TAG" https://github.com/godotengine/godot.git godot-source
+          git -C godot-source apply --check "$GITHUB_WORKSPACE/$GODOT_PATCH"
+          git -C godot-source apply "$GITHUB_WORKSPACE/$GODOT_PATCH"
+
+      - name: Compile patched Web template
+        if: steps.template-cache.outputs.cache-hit != 'true'
+        working-directory: godot-source
+        run: >-
+          scons platform=web target=template_release production=yes debug_symbols=no lto=none
+          threads=no arch=wasm32 -j2
+
+      - name: Store patched Web template
+        if: steps.template-cache.outputs.cache-hit != 'true'
+        run: |
+          install -Dm644 godot-source/bin/godot.web.template_release.wasm32.nothreads.zip \
+            .cache/custom-godot/web/web_nothreads_release.zip
+
+      - name: Upload patched Web template
+        uses: actions/upload-artifact@v7.0.1
+        with:
+          name: custom-godot-web-template
+          path: .cache/custom-godot/web/web_nothreads_release.zip
+          retention-days: 1
+
+  export:
+    name: Export Web package
+    needs: [editor, web-template]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Download patched editor
+        uses: actions/download-artifact@v8.0.1
+        with:
+          name: custom-godot-editor
+          path: .cache/custom-godot/editor
+
+      - name: Download patched Web template
+        uses: actions/download-artifact@v8.0.1
+        with:
+          name: custom-godot-web-template
+          path: .cache/custom-godot/web
+
+      - name: Install custom build
+        run: |
+          chmod +x .cache/custom-godot/editor/godot
+          template_dir="$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable"
+          mkdir -p "$template_dir"
+          cp .cache/custom-godot/web/web_nothreads_release.zip "$template_dir/web_nothreads_release.zip"
+
+      - name: Validate translations
+        run: python3 tools/validate_translations.py
+
+      - name: Validate custom GDScript API
+        run: |
+          .cache/custom-godot/editor/godot --headless --path . --editor --quit
+          .cache/custom-godot/editor/godot --headless --path . --script res://tests/TestCustomGodotBuild.gd
+
+      - name: Test full course
+        run: >-
+          .cache/custom-godot/editor/godot --headless --path .
+          res://tests/integration_test_course.tscn --
+          --test-profile=IntegrationTest
+
+      - name: Export Web package
+        env:
+          GODOT_BINARY: .cache/custom-godot/editor/godot
+        run: ./export.sh web
+
+      - name: Verify Web package
+        run: |
+          test -s build/index.html
+          test -s build/index.js
+          test -s build/index.wasm
+          test -s build/index.pck
+
+      - name: Upload Web package
+        uses: actions/upload-artifact@v7.0.1
+        with:
+          name: learn-gdscript-web
+          path: build
+          if-no-files-found: error
