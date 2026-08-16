@@ -19,15 +19,23 @@ func test_use_a_vector_to_increase_scale() -> String:
 		GDExpr.any_of(
 			GDExpr.assignment(
 				GDExpr.identifier("scale"),
-				GDExpr.literal(Vector2(0.2, 0.2), true),
-				GDAssignmentNode.OP_MULTIPLICATION
+				GDExpr.function_call(
+					"Vector2",
+					GDExpr.literal(0.2, true),
+					GDExpr.literal(0.2, true),
+				),
+				GDAssignmentNode.OP_ADDITION
 			),
 			GDExpr.assignment(
 				GDExpr.identifier("scale"),
 				GDExpr.bin_op(
 					GDExpr.identifier("scale"),
-					GDExpr.literal(Vector2(0.2, 0.2), true),
-					GDBinaryOpNode.OP_MULTIPLICATION
+					GDExpr.function_call(
+						"Vector2",
+						GDExpr.literal(0.2, true),
+						GDExpr.literal(0.2, true),
+					),
+					GDBinaryOpNode.OP_ADDITION
 				)
 			)
 		)
@@ -43,4 +51,3 @@ func test_correct_scale_after_2_levels() -> String:
 		return ""
 
 	return tr("scale's value is %s; It should be (1.4, 1.4) after levelling up 2 times.") % scale
-
