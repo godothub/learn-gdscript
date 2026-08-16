@@ -26,6 +26,7 @@ build/**/
 course/**/*.lgd
 
 # Dev tools.
+__pycache__/
 
 # Visual Studio Code
 .vscode/
