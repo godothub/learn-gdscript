@@ -1,8 +1,6 @@
 # Analyzing student code with the GDScript AST
 
-The app runs on the official Godot 4.7 editor. Official Godot does not expose the full GDScript parser tree, so the runtime falls back to a lightweight tokenizer-based analyzer when the optional parser wrapper class is unavailable.
-
-The notes below only apply when running a build that exposes the optional `GDScriptErrorChecker` wrapper.
+The app uses a custom version of the Godot engine that exposes the GDScriptParser's parse tree.
 
 ## Access
 
@@ -22,7 +20,7 @@ See the in-editor documentation for the individual `GDNode` RefCounted objects f
 
 ### High level access
 
-The `GDScriptASTAnalyzer` class is available to make accessing data easier without worrying about the optional wrapper API as much.
+The `GDScriptASTAnalyzer` class is available to make accessing data easier without worrying about the API as much.
 
 ```gdscript
 var checker = GDScriptErrorChecker.new()

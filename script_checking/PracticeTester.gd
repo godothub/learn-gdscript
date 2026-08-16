@@ -18,9 +18,10 @@ var _scene_root_viewport: Node
 # Reference to the edited script slice. Use it to look at the user's code.
 var _slice: ScriptSlice
 var _code_lines := []
-var _checker: RefCounted
-var _analyzer: GDScriptLocalAnalyzer
+var _checker: GDScriptErrorChecker
+var _analyzer: GDScriptASTAnalyzer
 var _checks: Array[Check]
+var _invalid_messages: Array[String] = []
 
 
 # We're not using _init() because it doesn't work unless you define it and call the parent's constructor in child classes. It would add boilerplate to every PracticeTester script.
@@ -40,20 +41,23 @@ func get_test_names() -> Array:
 	return _checks.map(func (check: Check) -> Dictionary: return {"description": check._description, "tooltip": check._tooltip})
 
 
+func prevalidate(node: Node) -> bool:
+	_prepare()
+	var node_script: Script = node.get_script()
+	var script_path := ""
+	if node_script and node_script is GDScript:
+		script_path = (node_script as GDScript).resource_path.get_file()
+	if not _prevalidate(_invalid_messages):
+		for message in _invalid_messages:
+			MessageBus.print_error(message, script_path)
+		return false
+	return true
+
+
 func _update_analyzer() -> void:
-	if not ClassDB.class_exists(OfflineScriptVerifier.PARSE_WRAPPER_CLASS):
-		_analyzer = MiniGDScriptTokenizer.new(_slice.current_text)
-		return
-
-	_checker = ClassDB.instantiate(OfflineScriptVerifier.PARSE_WRAPPER_CLASS) as RefCounted
-	if not _checker:
-		_analyzer = MiniGDScriptTokenizer.new(_slice.current_text)
-		return
-
-	@warning_ignore("unsafe_method_access")
+	_checker = GDScriptErrorChecker.new()
 	_checker.set_source(_slice.current_text)
-	@warning_ignore("unsafe_method_access")
-	var root = _checker.get_root_parse_node()
+	var root := _checker.get_root_parse_node()
 	_analyzer = GDScriptASTAnalyzer.new(root)
 
 
@@ -104,6 +108,13 @@ func _prepare() -> void:
 # Called after running tests.
 func _clean_up() -> void:
 	pass
+
+
+# Virtual method.
+# Called right before _run. Sets a flag if the script is invalid
+@warning_ignore("unused_parameter")
+func _prevalidate(invalid_errors: Array[String]) -> bool:
+	return true
 
 
 # Returns true if a line in the input `code` matches one of the `target_lines`.
