@@ -12,7 +12,7 @@ msgstr ""
 
 #: course/common/CustomHealthBar.tscn
 msgid "health = 100"
-msgstr "生命值 = 100"
+msgstr "health = 100"
 
 #: course/common/inventory/DictInventory.tscn
 #: course/lesson-26-looping-over-dictionaries/display-inventory/DisplayInventory.tscn
@@ -58,7 +58,7 @@ msgstr "var"
 #: course/lesson-12-using-variables/visuals/VariableDefinition.tscn
 #: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
 msgid "variable_name"
-msgstr "变量名"
+msgstr "variable_name"
 
 #: course/lesson-12-using-variables/visuals/VariableDefinition.tscn
 #: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
@@ -86,7 +86,7 @@ msgstr "Vector2(100, 100)"
 
 #: course/lesson-17-while-loops/visuals/ExampleBoard.tscn
 msgid "grid_size = Vector2(3, 3)"
-msgstr "网格大小 = Vector2(3, 3)"
+msgstr "grid_size = Vector2(3, 3)"
 
 #: course/lesson-17-while-loops/visuals/ExampleBoardWhile.tscn
 #: course/lesson-17-while-loops/visuals/ExampleRobotMoveRight.tscn
@@ -95,7 +95,7 @@ msgstr "网格大小 = Vector2(3, 3)"
 #: course/lesson-18-for-loops/visuals/BoardVisualFor.tscn
 #: course/lesson-18-for-loops/visuals/ExampleBoardFor.tscn
 msgid "cell = Vector2(0, 1)"
-msgstr "格子 = Vector2(0, 1)"
+msgstr "cell = Vector2(0, 1)"
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 #: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
@@ -105,7 +105,7 @@ msgstr "["
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 msgid "value_1"
-msgstr "值"
+msgstr "value_1"
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
@@ -114,7 +114,7 @@ msgstr ","
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 msgid "value_2"
-msgstr "值"
+msgstr "value_2"
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
@@ -167,7 +167,7 @@ msgstr "已完成"
 
 #: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
 msgid "array_name"
-msgstr "数组名"
+msgstr "array_name"
 
 #: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
 msgid "index"
@@ -264,11 +264,11 @@ msgstr ")"
 
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid "parameter_1"
-msgstr "参数_1"
+msgstr "parameter_1"
 
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid "parameter_2"
-msgstr "参数_2"
+msgstr "parameter_2"
 
 #: ui/UILesson.tscn
 msgid "Title"

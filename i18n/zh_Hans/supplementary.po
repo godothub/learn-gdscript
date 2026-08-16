@@ -88,7 +88,7 @@ msgstr "Godot 和 GDScript 内置了许多常量，这些常量同样无法更�
 
 #: script_checking/error_database.csv
 msgid "Look at what you are trying to change. If it is a constant (defined with the [code]const[/code] keyword or built into Godot), you have two options:"
-msgstr "看看你想修改的是什么。如果是常量（用 `const` 关键字定义或 Godot 内置），你有两种选择："
+msgstr "看看你正在尝试修改什么。如果它是常量（使用 [code]const[/code] 关键字定义或由 Godot 内置），有两种处理方式："
 
 #: script_checking/error_database.csv
 msgid "1. If the value should never change, or it comes from Godot, remove the line that tries to change it."
@@ -248,7 +248,7 @@ msgstr "3. 你写了函数定义，但忘了在冒号前加括号。"
 
 #: script_checking/error_database.csv
 msgid "If the error tells you it expected something, you likely forgot to write a name after a keyword like [code]var[/code], [code]func[/code], [code]for[/code], or [code]signal[/code], making your code invalid. Or you forgot parentheses in a function definition. You can address the error by adding the missing name or parentheses."
-msgstr "如果错误告诉你它预期的东西，你可能忘记在关键字后写一个名称，如 [code]var[/code]、[code]func[/code]、[code]for[/code] 或 [code] ]signal[/code]，使你的代码无效。 或者你忘记了函数定义中的括号。 你可以通过添加缺少的名称或括号来解决错误。"
+msgstr "如果错误提示缺少某个内容，你可能忘了在 [code]var[/code]、[code]func[/code]、[code]for[/code] 或 [code]signal[/code] 等关键字后写名称，导致代码无效；也可能是在函数定义中漏写了括号。补上缺少的名称或括号即可。"
 
 #: script_checking/error_database.csv
 msgid "If the error says you have something unexpected, you are likely missing a keyword like [code]var[/code], [code]func[/code], [code]for[/code], etc."
@@ -484,7 +484,7 @@ msgstr "你写了一个 while 循环，其中条件始终为真（例如 [code]w
 
 #: script_checking/error_database.csv
 msgid "To fix this, you need to either add a [code]break[/code] statement inside the loop so it can exit when a certain condition is met, or change the while loop condition to something that will become false. For example: [code]while position.x < 100: position.x -= 10[/code]."
-msgstr "要解决这个问题，你需要在循环内部添加一个 break 语句，以便在满足特定条件时退出循环；或者将 while 循环的条件改为一个会变为 false 的条件。例如：while position.x < 100: position.x -= 10。"
+msgstr "要修复这个问题，可以在循环内添加 [code]break[/code] 语句，让它在满足某个条件时退出；也可以把 while 循环条件改成最终会变为 false 的条件。例如：[code]while position.x < 100: position.x -= 10[/code]。"
 
 #: script_checking/error_database.csv
 msgid "The computer reached the end of the line of code, but the line had a syntax error."

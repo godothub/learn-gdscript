@@ -30,9 +30,8 @@ msgstr "告诉计算机要做什么"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-1-what-code-is-like/lesson.bbcode:9
-#, fuzzy
 msgid "Programming is the process of writing precise [glossary term=\"instructions\"] that tell a computer how to perform a task."
-msgstr "编程就是写出精确的指令的过程，告诉计算机如何执行某项任务。"
+msgstr "编程就是编写精确的[glossary term=\"instructions\"]指令，告诉计算机如何执行任务的过程。"
 
 #: course/lesson-1-what-code-is-like/lesson.bbcode:10
 msgid "A game's instructions are, for example: moving a character, drawing a life bar, or playing a sound."
@@ -121,9 +120,8 @@ msgid "This is a language by game developers for game developers. You can use it
 msgstr "这是一门由游戏开发者开发、为游戏开发者而生的语言。你可以在 Godot 游戏引擎中用它来制作游戏和应用程序。"
 
 #: course/lesson-1-what-code-is-like/lesson.bbcode:57
-#, fuzzy
 msgid "It's the language used by games like [ignore][url=https://store.steampowered.com/app/1637320/Dome_Keeper/]Dome Keeper[/url] and [ignore][url=https://store.steampowered.com/app/1942280/Brotato/]Brotato[/url], and Godot also powers hits like [ignore][url=https://store.steampowered.com/app/2835570/Buckshot_Roulette/]Buckshot Roulette[/url] and [ignore][url=https://store.steampowered.com/app/2868840/Slay_the_Spire_2/]Slay the Spire 2[/url]."
-msgstr "像游戏 [ignore][url=https://store.steampowered.com/app/1637320/Dome_Keeper/]Dome Keeper[/url] 和 [ignore][url=https://store.steampowered.com/app/1942280/Brotato/]土豆兄弟[/url]都是用Godot制作的."
+msgstr "这是 [ignore][url=https://store.steampowered.com/app/1637320/Dome_Keeper/]Dome Keeper[/url] 和 [ignore][url=https://store.steampowered.com/app/1942280/Brotato/]Brotato[/url] 等游戏使用的语言；Godot 还驱动了 [ignore][url=https://store.steampowered.com/app/2835570/Buckshot_Roulette/]Buckshot Roulette[/url]、[ignore][url=https://store.steampowered.com/app/2868840/Slay_the_Spire_2/]Slay the Spire 2[/url] 等热门作品。"
 
 #: course/lesson-1-what-code-is-like/lesson.bbcode:59
 msgid "GDScript is an excellent language to get started with programming because it's specialized. Unlike some other languages, it doesn't have an [i]overwhelming[/i] amount of features for you to learn."
@@ -422,16 +420,14 @@ msgstr "这段代码有误，运行时会引发一个错误。"
 #. TRANSLATORS: Practice goal
 #. The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-2-your-first-error/lesson.bbcode:41
-#, fuzzy
 msgid "The code defines an empty [glossary term=\"function\"] named [code]this_code_is_wrong[/code]."
-msgstr "这段代码定义了一个名为 [code]this_code_is_wrong[/code] 的空函数。"
+msgstr "这段代码定义了一个名为 [code]this_code_is_wrong[/code] 的空[glossary term=\"function\"]函数。"
 
 #. TRANSLATORS: Practice goal
 #. The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-2-your-first-error/lesson.bbcode:41
-#, fuzzy
 msgid "To work, the function should use the [glossary term=\"return\"] keyword. But this keyword is currently inside a comment, which the computer ignores."
-msgstr "要让它正常工作，函数需要使用 [code]return[/code] 关键字。但这个关键字目前写在了注释里，计算机会忽略它。"
+msgstr "要让它正常工作，函数需要使用 [glossary term=\"return\"]return 关键字。但这个关键字目前写在注释里，计算机会忽略它。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-2-your-first-error/lesson.bbcode:41
@@ -473,9 +469,8 @@ msgstr "每一种编程语言都提供了由其他程序员编写的丰富功能
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:9
-#, fuzzy
 msgid "We call a bundle of code created by fellow developers a [glossary term=\"library\"]."
-msgstr "我们把其他开发者写好的代码集合称为[i]库[/i]（library）。"
+msgstr "我们把其他开发者编写的代码集合称为[glossary term=\"library\"]库。"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:10
 msgid "It's a bunch of code sitting there, waiting for you to use it."
@@ -496,15 +491,13 @@ msgstr "写代码时，你总是会用到许多前辈开发者留下的代码。
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:18
-#, fuzzy
 msgid "In a moment, you'll write your first code. You'll use [glossary term=\"functions\"] created by the Godot developers."
-msgstr "稍后你就会写下你的第一段代码。你会用到 Godot 开发者们编写的 [i]函数[/i] （function）。"
+msgstr "稍后你就会写下第一段代码。你会用到 Godot 开发者创建的[glossary term=\"functions\"]函数。"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:19
-#, fuzzy
 msgid "A function is a list of [glossary term=\"instructions\"] with an exact name. We can tell the computer to execute all the instructions in sequence with that name."
-msgstr "函数是一组有确切名称的指令。我们通过这个名字，就可以让计算机按顺序执行这组指令。"
+msgstr "函数是一组拥有确切名称的[glossary term=\"instructions\"]指令。我们可以用这个名称让计算机依次执行所有指令。"
 
 #. TRANSLATORS: Heading
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:21
@@ -591,15 +584,13 @@ msgstr "函数参数"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:59
-#, fuzzy
 msgid "We use parentheses to call functions because you can give the function [glossary term=\"arguments\"] inside the parentheses when calling it."
-msgstr "调用函数时之所以要写括号，是因为你可以在括号里传入[i]参数[/i]（argument）。"
+msgstr "调用函数时使用括号，是因为你可以在括号里给函数传入[glossary term=\"arguments\"]参数。"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:60
-#, fuzzy
 msgid "Here's a [glossary term=\"sprite\"] standing straight. If we call the [code]rotate(0.3)[/code] function, the character [i]sprite[/i] turns by 0.3 radians."
-msgstr "这是一个笔直站立的[i]精灵[/i]（sprite）。如果调用 [code]rotate(0.3)[/code] 函数，角色[i]精灵[/i]就会旋转 0.3 弧度。"
+msgstr "这是一个直立的[glossary term=\"sprite\"]精灵。如果调用 [code]rotate(0.3)[/code] 函数，角色的[i]精灵[/i]会旋转 0.3 弧度。"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:77
 msgid "The [code]0.3[/code] part between the parentheses is the function's [i]argument[/i]."
@@ -633,9 +624,8 @@ msgstr "什么是弧度？"
 #. TRANSLATORS: Note content
 #. The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:78
-#, fuzzy
 msgid "The value of [code]0.3[/code] is an angle in [glossary term=\"radians\"]. In daily life, we're used to measuring angles in degrees. The radian is another scale commonly used in video games and math."
-msgstr "[code]0.3[/code] 这个值是以 [i]弧度[/i] （radian）为单位的角度。日常生活中我们习惯用度数来度量角度，而弧度是电子游戏和数学中另一种常用的度量方式。"
+msgstr "[code]0.3[/code] 是以[glossary term=\"radians\"]弧度为单位的角度。日常生活中我们习惯用度数测量角度，而弧度是电子游戏和数学中常用的另一种度量方式。"
 
 #. TRANSLATORS: Note content
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:79
@@ -801,9 +791,8 @@ msgstr "机器人歪了。通过函数调用帮它站直。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:146
-#, fuzzy
 msgid "You need to use the rotate() function, and give the proper arguments."
-msgstr "在之前的课程中，你使用了 [code]rotate()[/code] 函数并给了它一个 [i] 参数[/i]。"
+msgstr "你需要使用 rotate() 函数，并传入正确的参数。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-3-standing-on-shoulders-of-giants/lesson.bbcode:146
@@ -841,24 +830,19 @@ msgstr "这个小海龟是一个小机器，它能向前移动、转动，并在
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-4-drawing-a-rectangle/lesson.bbcode:14
-#, fuzzy
 msgid "To make it draw, you give it a list of [glossary term=\"instructions\"]: on each code line, you call one specific function."
-msgstr "为了让它画起来，你要给它一系列的指令：在每一行代码上，调用一个特定的函数。"
+msgstr "要让它绘图，你需要给它一系列[glossary term=\"instructions\"]指令：每行代码调用一个特定函数。"
 
 #: course/lesson-4-drawing-a-rectangle/lesson.bbcode:15
 msgid "We prepared several functions for you:"
 msgstr "这些是我们已经准备好的函数："
 
 #: course/lesson-4-drawing-a-rectangle/lesson.bbcode:16
-#, fuzzy
 msgid ""
 "- [code]move_forward(pixels)[/code] makes the turtle move forward over a given distance in [i]pixels[/i].\n"
 "- [code]turn_right(degrees)[/code] makes the turtle turn clockwise by a precise amount of [i]degrees[/i].\n"
 "- [code]turn_left(degrees)[/code] works the same as [code]turn_right(degrees)[/code], except the turtle turns counter-clockwise."
-msgstr ""
-"- [code]move_forward(pixels)[/code] 使海龟向前移动 [i]pixels[/i] 中的给定距离。\n"
-"- [code]turn_right(degrees)[/code] 使海龟向右转动 [i]degrees[/i] 度。\n"
-"- [code]turn_left(degrees)[/code] 与 [code]turn_right(degrees)[/code] 相同，只是海龟向左转。"
+msgstr "- [code]move_forward(pixels)[/code] 使海龟向前移动给定的 [i]像素[/i] 距离。  - [code]turn_right(degrees)[/code] 使海龟顺时针精确旋转指定的 [i]度数[/i]。  - [code]turn_left(degrees)[/code] 与 [code]turn_right(degrees)[/code] 作用相同，只是海龟逆时针旋转。"
 
 #: course/lesson-4-drawing-a-rectangle/lesson.bbcode:17
 msgid "You'll use these functions the same way you used [code]rotate()[/code] before."
@@ -925,7 +909,7 @@ msgstr "函数调用后海龟会向前移动[code]30[/code]个像素。"
 #: course/lesson-4-drawing-a-rectangle/lesson.bbcode:47
 #: course/lesson-5-your-first-function/lesson.bbcode:80
 msgid "move_forward"
-msgstr "移动_向前"
+msgstr "move_forward"
 
 #. TRANSLATORS: Heading
 #: course/lesson-4-drawing-a-rectangle/lesson.bbcode:58
@@ -986,9 +970,8 @@ msgstr "使用海龟画一个正方形的角。 然后，你将在它的基础�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-4-drawing-a-rectangle/lesson.bbcode:66
-#, fuzzy
 msgid "You need to add two arguments to the [code]turn_right()[/code] and [code]move_forward()[/code] functions: [code]90[/code] and [code]200[/code]."
-msgstr "为此，请将 [code]rotate()[/code] 和 [code]move_local_x()[/code] 函数添加到 [code]_process()[/code]。"
+msgstr "你需要在 [code]turn_right()[/code] 和 [code]move_forward()[/code] 函数中添加两个参数：[code]90[/code] 和 [code]200[/code]。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-4-drawing-a-rectangle/lesson.bbcode:94
@@ -1012,9 +995,8 @@ msgstr "根据你画过的直角，现在需要绘制一个完整的矩形。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-4-drawing-a-rectangle/lesson.bbcode:94
-#, fuzzy
 msgid "Both [code]move_forward()[/code] and [code]turn_right()[/code] take a numerical argument between the parenthesis"
-msgstr "使用 [code]move_forward()[/code] 和 [code]turn_right()[/code] 函数来指示海龟。"
+msgstr "[code]move_forward()[/code] 和 [code]turn_right()[/code] 都在括号内接受一个数字参数"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-4-drawing-a-rectangle/lesson.bbcode:94
@@ -1083,9 +1065,8 @@ msgstr "函数是指令序列"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-5-your-first-function/lesson.bbcode:9
-#, fuzzy
 msgid "Functions are [i]sequences of [glossary term=\"instructions\"][/i] we give a name. We call that name an [i]identifier[/i]."
-msgstr "对一些[i]指令序列[/i]起个名字就是一个函数。 我们称这个名字为[i]标识符[/i]。"
+msgstr "函数是我们为其命名的[i][glossary term=\"instructions\"]指令序列[/i]。这个名称叫作[i]标识符[/i]。"
 
 #: course/lesson-5-your-first-function/lesson.bbcode:10
 msgid "Using the identifier, we can get the computer to execute all the instructions inside the function as many times as we need. This is what a [i]function call[/i] does."
@@ -1363,9 +1344,8 @@ msgstr "你需要在 draw_square() 下方定义一个名为 [code]draw_three_squ
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-5-your-first-function/lesson.bbcode:123
-#, fuzzy
 msgid "Your new function should call [code]draw_square()[/code] three times, on three different lines."
-msgstr "你有这个绘制一个正方形的函数：[code]draw_square()[/code]。 用它来画三个正方形。"
+msgstr "你的新函数应该调用 [code]draw_square()[/code] 三次，分别写在三行不同的代码上。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-5-your-first-function/lesson.bbcode:123
@@ -1387,15 +1367,13 @@ msgstr "这个功能有点限制。 相反，如果我们有一个函数来绘�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:9
-#, fuzzy
 msgid "In previous lessons, you used the [code]rotate()[/code] function and gave it an [glossary term=\"argument\"]."
-msgstr "在之前的课程中，你使用了 [code]rotate()[/code] 函数并给了它一个 [i] 参数[/i]。"
+msgstr "在之前的课程中，你使用了 [code]rotate()[/code] 函数，并给它传入了一个[glossary term=\"argument\"]参数。"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:11
-#, fuzzy
 msgid "Just like [code]rotate()[/code], we can also give our functions [glossary term=\"parameters\"]."
-msgstr "就像 [code]rotate()[/code] 一样，我们也可以给我们的函数 [i]参数[/i]。 参数是你传递给函数的值的标签。"
+msgstr "和 [code]rotate()[/code] 一样，我们也可以给自己的函数添加[glossary term=\"parameters\"]参数。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:12
 msgid "Parameters act as [i]placeholders[/i] in the function's code. They work like blank spaces that get filled in each time someone calls your function."
@@ -1403,21 +1381,19 @@ msgstr "参数在函数代码中充当[i]占位符[/i]。它们就像每次有�
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:13
 msgid "When you write a function with parameters, you create a flexible template that can work with different values each time you use it. Let's see how the rotate() function is defined and uses a parameter:"
-msgstr "当您编写带参数的函数时，您创建了一个灵活的模板，每次使用它时都可以处理不同的值。让我们看看rotate（）函数是如何定义和使用参数的："
+msgstr "编写带参数的函数时，你创建的是一个能在每次使用时处理不同值的灵活模板。来看看 rotate() 函数是如何定义并使用参数的："
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:29
-#, fuzzy
 msgid "For now, focus on the first line, the function [i]definition[/i]: [code]func rotate(radians)[/code]."
-msgstr "现在，请关注第一行：[code]func rotate(radians)[/code]。"
+msgstr "现在，请关注第一行，函数[i]定义[/i]：[code]func rotate(radians)[/code]。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:30
 msgid "The word [code]radians[/code] is the function's parameter. It's the placeholder that gets \"replaced\" with the actual value when you call the function."
 msgstr "单词[code]radians[/code]是函数的参数。它是在调用函数时被实际值“替换”的占位符。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:31
-#, fuzzy
 msgid "When you [i]call[/i] this function with [code]rotate(0.5)[/code], the computer replaces the name \"radians\" in the function with [code]0.5[/code]."
-msgstr "当你调用 [code]rotate(0.5)[/code] 时，计算机会将值 [code]0.5[/code] 绑定到标签 [code]radians[/code]。"
+msgstr "当你[i]调用[/i] [code]rotate(0.5)[/code] 时，计算机会将函数中的“radians”替换为[code]0.5[/code]。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:32
 msgid "Each time you call the function, the replacement happens again: If you call [code]rotate(1.2)[/code], [code]radians[/code] becomes [code]1.2[/code]."
@@ -1439,9 +1415,8 @@ msgstr "参数是一种占位符，在调用函数时，它会被你传入的实
 
 #. TRANSLATORS: Quiz explanation
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:29
-#, fuzzy
 msgid "The value can be different each time you call the function: it depends on what you put in parentheses."
-msgstr "调用时值可能会改变：这取决于你在调用函数时放入括号中的内容。"
+msgstr "每次调用函数时，这个值都可以不同；它取决于你在括号中填写的内容。"
 
 #. TRANSLATORS: Quiz answer
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:29
@@ -1464,9 +1439,8 @@ msgid "How to create functions with parameters"
 msgstr "如何创建带参数的函数"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:44
-#, fuzzy
 msgid "When you write a function [i]definition[/i] (the line starting with the [code]func[/code] keyword), you can add parameters."
-msgstr "你可以在 写函数的[i]定义[/i]（以 [code]func[/code] 关键字开头的行）时提供函数参数。"
+msgstr "编写函数的[i]定义[/i]（以 [code]func[/code] 关键字开头的那一行）时，可以添加参数。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:45
 msgid "To add a parameter, write a placeholder name inside the parentheses. When someone calls your function with a value, every copy of the parameter in the function gets replaced with that value."
@@ -1477,9 +1451,8 @@ msgid "You can give parameters any name! How you name functions and parameters i
 msgstr "你可以为参数指定任何名称！ 如何命名函数和参数取决于你。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:53
-#, fuzzy
 msgid "Just remember that names cannot contain spaces. To write parameter names with multiple words, in GDScript, we use underscores by convention."
-msgstr "只不过要留意，名称不能包含空格。 如果要在一个名称里用到多个单词，你需要使用下划线分隔。"
+msgstr "请记住，名称中不能包含空格。在 GDScript 中，按约定应使用下划线连接由多个单词组成的参数名。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:54
 msgid "The following function definition is exactly equivalent to the previous one."
@@ -1490,9 +1463,8 @@ msgid "Parameters make your code easier to reuse. You write the function once as
 msgstr "参数让你的代码更易于重复使用。你只需把函数作为模板编写一次，就可以通过不同的值多次调用它。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:59
-#, fuzzy
 msgid "Here's an example with a function to draw any square. The parameter [code]size[/code] is a placeholder. Use the slider to change the value. When you click the button, the app calls [code]draw_square()[/code] and the placeholder gets replaced with your value, drawing squares of different sizes."
-msgstr "这是一个绘制任意正方形的函数的示例。 参数 [code]length[/code] 是一个占位符。使用滑块来调整数值。点击按钮时，应用会调用 [code]draw_square()[/code] ，占位符将会被替换为你设定的值，然后绘制不同大小的正方形。"
+msgstr "这是一个绘制任意正方形的函数的示例。参数 [code]size[/code] 是一个占位符。使用滑块来调整数值。点击按钮时，应用会调用 [code]draw_square()[/code]，占位符将会被替换为你设定的值，然后绘制不同大小的正方形。"
 
 #. TRANSLATORS: Quiz question
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:60
@@ -1535,14 +1507,12 @@ msgid "Functions can have multiple parameters"
 msgstr "函数可以有多个参数"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:78
-#, fuzzy
 msgid "A function can have multiple parameters. You can use as many placeholders as you [i]need[/i]."
-msgstr "你可以在一个函数中使用多个参数。 事实上，你 [i] 想要多少 [/i] 都可以。"
+msgstr "一个函数可以有多个参数。你可以根据[i]需要[/i]使用任意数量的占位符。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:79
-#, fuzzy
 msgid "To add multiple parameters, write a comma between each placeholder name."
-msgstr "要分隔函数参数，你需要在它们之间写一个逗号。"
+msgstr "要添加多个参数，请在每个占位符名称之间写一个逗号。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:80
 msgid "For example, [code]func move(x, y)[/code] has two placeholders: [code]x[/code] and [code]y[/code]. Each one gets replaced with its own value when you call the function."
@@ -1550,9 +1520,8 @@ msgstr "例如， [code]func move(x, y)[/code] 有两个占位符： [code]x[/co
 
 #. TRANSLATORS: Note title
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:80
-#, fuzzy
 msgid "Must I write spaces between function parameters?"
-msgstr "我必须在函数参数之间写空格吗？"
+msgstr "函数参数之间必须写空格吗？"
 
 #. TRANSLATORS: Note content
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:81
@@ -1570,14 +1539,12 @@ msgid "We often use spaces after the comma for readability."
 msgstr "为了便于阅读，我们才经常在逗号后使用空格。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:92
-#, fuzzy
 msgid "The following example shows a function with two parameters. The function moves an entity on both the X and Y axes."
-msgstr "以下示例定义了一个函数，该函数使用两个参数在 X 轴和 Y 轴上移动实体。"
+msgstr "下面的示例展示了一个带有两个参数的函数。该函数会让实体沿 X 轴和 Y 轴移动。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:93
-#, fuzzy
 msgid "When you call [code]move_local_xy(50, 100)[/code], every [code]offset_x[/code] in the function gets replaced with [code]50[/code], and every [code]offset_y[/code] gets replaced with [code]100[/code]."
-msgstr "当你调用 [code]move(50, 100)[/code] 时，函数中的所有 [code]x[/code] 都会被替换为 [code]50[/code] ，所有 [code]y[/code] 都会被替换为 [code]100[/code] 。"
+msgstr "当你调用 [code]move_local_xy(50, 100)[/code] 时，函数中的所有 [code]offset_x[/code] 都会被替换为 [code]50[/code] ，所有 [code]offset_y[/code] 都会被替换为 [code]100[/code] 。"
 
 #. TRANSLATORS: Note title
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:94
@@ -1627,7 +1594,7 @@ msgstr "现在，你必须在编码时输入每个字母，因此长名称可能
 #. TRANSLATORS: Note content
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:103
 msgid "However, this is good for learning: it trains your fingers to [ignore]type precisely."
-msgstr "但是，这对学习有好处：它可以训练你的手指打字做到随心所欲。"
+msgstr "不过这对学习很有帮助：它能训练你的手指[ignore]准确输入。"
 
 #. TRANSLATORS: Note content
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:104
@@ -1637,7 +1604,7 @@ msgstr "然后，在你完成本课程后，你会发现当你实际编写游戏
 #. TRANSLATORS: Note content
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:105
 msgid "Based on a few characters you [ignore]type, it will offer you to complete long names."
-msgstr "根据你键入的几个字符，它会为你补完完整的长名称。"
+msgstr "只需[ignore]输入几个字符，它就会建议补全较长的名称。"
 
 #. TRANSLATORS: Quiz question
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:118
@@ -1672,22 +1639,21 @@ msgstr "你始终得将函数参数写在括号内。 要定义多个参数，�
 #. TRANSLATORS: Quiz answer
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:124
 msgid "func function_name(parameter_1, parameter_2, ...):"
-msgstr "func 函数名(参数_1, 参数_2, ...):"
+msgstr "func function_name(parameter_1, parameter_2, ...):"
 
 #. TRANSLATORS: Quiz answer
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:124
 msgid "func function_name(parameter_1 parameter_2 ...):"
-msgstr "func 函数名(参数_1 参数_2 ...):"
+msgstr "func function_name(parameter_1 parameter_2 ...):"
 
 #. TRANSLATORS: Quiz answer
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:124
 msgid "func function_name(): parameter_1, parameter_2, ..."
-msgstr "func 函数名(): 参数_1, 参数_2, ..."
+msgstr "func function_name(): parameter_1, parameter_2, ..."
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:135
-#, fuzzy
 msgid "Now it's your turn to create a function with multiple parameters."
-msgstr "现在轮到你来创建一个多参数的函数了：一个可以绘制任意大小矩形的函数。"
+msgstr "现在轮到你创建一个带有多个参数的函数了。"
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:136
 msgid "In the following practices, you'll write functions that I will call with different values. Your functions need to work correctly no matter what values the app passes to them."
@@ -1710,13 +1676,11 @@ msgstr "我将使用不同的值调用你的函数两次："
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:135
-#, fuzzy
 msgid ""
 "[code]draw_corner(240)[/code]\n"
 "[code]draw_corner(120)[/code]"
-msgstr ""
-"[code]draw_corner(240)[/code]\n"
-"[code]draw_corner(120)[/code]"
+msgstr "[code]draw_corner(240)[/code]\n[code]draw_corner(120)[/code]"
+
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:135
@@ -1725,9 +1689,8 @@ msgstr "你的任务是在函数定义中添加一个名为 [code]length[/code] 
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:135
-#, fuzzy
 msgid "Your function should move the turtle forward by an amount defined by the [code]length[/code] parameter, turn right [code]90[/code] degrees, then move forward by [code]length[/code] again."
-msgstr "该函数将使海龟向前移动一个由参数 [code]length[/code] 定义的量，转动 [code]90[/code] 度，然后向前移动 [code]length[/code] 个像素。"
+msgstr "你的函数应让海龟向前移动 [code]length[/code] 参数指定的距离，右转 [code]90[/code] 度，然后再次向前移动 [code]length[/code]。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:135
@@ -1751,9 +1714,8 @@ msgstr "使用多个参数"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:164
-#, fuzzy
 msgid "Now let's make the [code]draw_corner()[/code] function even more flexible. We'll add a second placeholder so the angle can also vary."
-msgstr "在这个练习中，我们将改进我们的 [code]draw_corner()[/code] 函数，以便角度也可以变化。"
+msgstr "现在让 [code]draw_corner()[/code] 函数更加灵活。我们将添加第二个占位符，使角度也可以变化。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:164
@@ -1762,19 +1724,16 @@ msgstr "我将用不同的长度和角度来调用你的函数："
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:164
-#, fuzzy
 msgid ""
 "[code]draw_corner(240, 45)[/code]\n"
 "[code]draw_corner(120, 90)[/code]"
-msgstr ""
-"[code]draw_corner(240, 45)[/code]\n"
-"[code]draw_corner(120, 90)[/code]"
+msgstr "[code]draw_corner(240, 45)[/code]\n[code]draw_corner(120, 90)[/code]"
+
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:164
-#, fuzzy
 msgid "Your task is to add the [code]angle[/code] parameter after [code]length[/code] in the function definition. Remember to separate the two placeholders with a comma."
-msgstr "将 [code]angle[/code] 参数添加到 [code]draw_corner()[/code] 函数中，放在[code]length[/code]参数之后，并使用它来绘制不同角度的角。"
+msgstr "你的任务是：在函数定义中，将[code]angle[/code]参数添加到[code]length[/code]之后。记得用逗号分隔这两个占位符。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:164
@@ -1798,12 +1757,8 @@ msgstr "在这个练习中，你需要添加两次 [code]angle[/code] 参数。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:164
-#, fuzzy
 msgid "Use [code]func draw_corner(length, angle):[/code]"
-msgstr ""
-"[code]\n"
-"func _process(delta):\n"
-"[/code]"
+msgstr "使用 [code]func draw_corner(length, angle):[/code]"
 
 #. TRANSLATORS: Practice title
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
@@ -1822,19 +1777,16 @@ msgstr "我将用不同的尺寸调用你的函数："
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
-#, fuzzy
 msgid ""
 "[code]draw_square(200)[/code]\n"
 "[code]draw_square(100)[/code]"
-msgstr ""
-"[code]draw_square(200)[/code]\n"
-"[code]draw_square(100)[/code]"
+msgstr "[code]draw_square(200)[/code]\n[code]draw_square(100)[/code]"
+
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
-#, fuzzy
 msgid "Write a function named [code]draw_square()[/code] with one parameter called [code]length[/code]. Remember, this parameter is a placeholder that gets filled with the actual value when the function is called."
-msgstr "创建一个名为 [code]draw_square()[/code] 的函数，它有一个参数：正方形边的 [code]length[/code]。"
+msgstr "编写一个名为 [code]draw_square()[/code] 的函数，并添加一个名为 [code]length[/code] 的参数。请记住，这个参数是占位符，调用函数时会由实际值填入。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
@@ -1858,12 +1810,8 @@ msgstr "你需要在函数定义中指定一个参数。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
-#, fuzzy
 msgid "Use [code]func draw_square(length):[/code]"
-msgstr ""
-"[code]\n"
-"func _process(delta):\n"
-"[/code]"
+msgstr "使用 [code]func draw_square(length):[/code]"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
@@ -1882,9 +1830,8 @@ msgstr "绘制任意大小的矩形"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:220
-#, fuzzy
 msgid "Let's create a function to draw rectangles with any length and height."
-msgstr "使用两个参数，编写一个函数来绘制任意角度的角。"
+msgstr "让我们创建一个能够绘制任意长度和高度矩形的函数。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:220
@@ -1893,13 +1840,11 @@ msgstr "我将使用不同的尺寸调用你的函数两次："
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:220
-#, fuzzy
 msgid ""
 "[code]draw_rectangle(260, 180)[/code]\n"
 "[code]draw_rectangle(160, 210)[/code]"
-msgstr ""
-"[code]draw_rectangle(260, 180)[/code]\n"
-"[code]draw_rectangle(160, 210)[/code]"
+msgstr "[code]draw_rectangle(260, 180)[/code]\n[code]draw_rectangle(160, 210)[/code]"
+
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:220
@@ -1933,12 +1878,8 @@ msgstr "你需要在函数定义中指定这两个参数。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:220
-#, fuzzy
 msgid "Use [code]func draw_rectangle(length, height):[/code]"
-msgstr ""
-"[code]\n"
-"func _process(delta):\n"
-"[/code]"
+msgstr "使用 [code]func draw_rectangle(length, height):[/code]"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:220
@@ -1974,9 +1915,8 @@ msgstr "还有很多很多。你需要存储、读取和更新这些值。"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-7-member-variables/lesson.bbcode:17
-#, fuzzy
 msgid "We call those values [i][glossary term=\"variables\"][/i]. Variables are labels you use to keep track of values that vary over time. Here's an example of a variable tracking a character or monster's health."
-msgstr "我们把这些值称为 [i]变量[/i] （variable）。变量就是用来追踪随时间变化的值的标签。下面是一个追踪角色或怪物生命值的变量示例。"
+msgstr "我们把这些值称为[i][glossary term=\"variables\"]变量[/i]。变量是用于跟踪随时间变化的值的标签。下面是一个跟踪角色或怪物生命值的变量示例。"
 
 #: course/lesson-7-member-variables/lesson.bbcode:21
 msgid "The line above defines a new variable named [code]health[/code] and assigns it a starting value of [code]100[/code] (that's what the equal sign does, more on that below)."
@@ -1988,9 +1928,8 @@ msgstr "你在上一课中见过的函数参数，也是变量的一种。"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-7-member-variables/lesson.bbcode:23
-#, fuzzy
 msgid "In this lesson, we start using variables built into Godot. They're a particular kind called [i][glossary term=\"member variables\"][/i]."
-msgstr "本课中，我们从使用 Godot 内置的变量开始。它们是一种特殊的类型，叫做 [i]成员变量[/i] （member variable）。"
+msgstr "本课开始使用 Godot 内置的变量。它们是一种特殊的变量，称为[i][glossary term=\"member variables\"]成员变量[/i]。"
 
 #: course/lesson-7-member-variables/lesson.bbcode:24
 msgid "Member variables are values attached to a game entity. They're useful properties like the [code]position[/code], [code]rotation[/code], and [code]scale[/code] of a character."
@@ -2210,9 +2149,8 @@ msgstr "你应该把 X 位置设为 120，把 Y 位置设为 100。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-7-member-variables/lesson.bbcode:112
-#, fuzzy
 msgid "You need to pass the numbers 200 and 120 respectively to draw_rectangle()."
-msgstr "你需要替换代码编辑器中的数字，来画出正确的矩形。"
+msgstr "你需要分别将数字 200 和 120 传递给 draw_rectangle()。"
 
 #. TRANSLATORS: Practice title
 #: course/lesson-7-member-variables/lesson.bbcode:133
@@ -2271,9 +2209,8 @@ msgstr "定义你自己的变量"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-8-defining-variables/lesson.bbcode:3
-#, fuzzy
 msgid "In the previous lesson, you used a predefined member [glossary term=\"variable\"] named [code]position[/code]."
-msgstr "在上一课中，你使用了一个名为 [code]position[/code] 的预定义成员变量。"
+msgstr "上一课中，你使用了一个名为 [code]position[/code] 的预定义成员[glossary term=\"variable\"]变量。"
 
 #: course/lesson-8-defining-variables/lesson.bbcode:4
 msgid "In your projects, you will need to define your own variables."
@@ -2338,9 +2275,8 @@ msgstr "与函数一样，成员变量的名称在给定代码文件中必须是
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-8-defining-variables/lesson.bbcode:41
-#, fuzzy
 msgid "To use a variable, you want to [glossary term=\"assign\"] it a starting value. You can do so using the equal sign (=)."
-msgstr "要使用变量，你需要为其分配一个起始值。你可以使用等号 (=) 执行此操作。"
+msgstr "要使用变量，需要先为它[glossary term=\"assign\"]赋一个初始值。可以用等号（=）完成赋值。"
 
 #: course/lesson-8-defining-variables/lesson.bbcode:42
 msgid "This code assigns the value [code]100[/code] to a new variable named [code]health[/code]."
@@ -2462,9 +2398,8 @@ msgstr "在本练习中，你将定义你的第一个变量并为其指定一个
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-8-defining-variables/lesson.bbcode:100
-#, fuzzy
 msgid "To define a variable, you write the keyword var, a space, and the variable name"
-msgstr "要访问子变量，需要在父变量名和子变量名之间写一个点号。"
+msgstr "要定义一个变量，你需要写下关键字 var，一个空格，然后是变量名"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-8-defining-variables/lesson.bbcode:100
@@ -2603,9 +2538,8 @@ msgstr "学习如何处理对类似这个机器人的实体造成伤害的功能
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:50
-#, fuzzy
 msgid "Add an instruction to subtract [code]amount[/code] from [code]health[/code]."
-msgstr "第 2 行从 [code]health[/code] 中减去 [code]amount[/code]（一定数量）。"
+msgstr "添加一条指令，从 [code]health[/code] 中减去 [code]amount[/code]。"
 
 #. TRANSLATORS: Practice title
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:72
@@ -2639,9 +2573,8 @@ msgstr "在扣血练习后我们的机器人需要治疗！创建一个函数来
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:72
-#, fuzzy
 msgid "Define the [code]heal()[/code] function using [code]func[/code]"
-msgstr "之前我们把 [code]range()[/code] 函数和 [code]for[/code] 循环结合使用。"
+msgstr "使用 [code]func[/code] 定义 [code]heal()[/code] 函数"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:72
@@ -2745,9 +2678,8 @@ msgstr "从那里开始，每一帧，Godot 都会运行 [code]_process()[/code]
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-10-the-game-loop/lesson.bbcode:56
-#, fuzzy
 msgid "Since we wrote a [code]rotate()[/code] instruction, Godot is rotating the character by [code]0.05[/code] [glossary term=\"radians\"] [b]many[/b] times a second."
-msgstr "由于我们编写了 [code]rotate()[/code] 指令，相当于 Godot 每秒将角色以 [code]0.05[/code] 弧度旋转了 [b]很多[/b] 次。"
+msgstr "由于我们编写了 [code]rotate()[/code] 指令，Godot 每秒会让角色旋转 [code]0.05[/code] [glossary term=\"radians\"]弧度[b]很多[/b]次。"
 
 #. TRANSLATORS: Quiz question
 #: course/lesson-10-the-game-loop/lesson.bbcode:56
@@ -2795,15 +2727,13 @@ msgstr "每帧大概旋转 [code]0.05[/code] 弧度应该就够了。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-10-the-game-loop/lesson.bbcode:66
-#, fuzzy
 msgid "Call the [code]rotate()[/code] function"
-msgstr "以 [code]_process()[/code] 函数为例。"
+msgstr "调用 [code]rotate()[/code] 函数"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-10-the-game-loop/lesson.bbcode:66
-#, fuzzy
 msgid "The [code]rotate()[/code] function takes one parameter"
-msgstr "[code]_process()[/code] 函数有一个参数：[code]delta[/code]。"
+msgstr "[code]rotate()[/code] 函数接受一个参数"
 
 #. TRANSLATORS: Practice title
 #: course/lesson-10-the-game-loop/lesson.bbcode:85
@@ -2828,9 +2758,8 @@ msgstr "使用每帧 [code]0.05[/code] 弧度的旋转速度，每帧移动机�
 #. TRANSLATORS: Practice hint
 #: course/lesson-10-the-game-loop/lesson.bbcode:85
 #: course/lesson-11-time-delta/lesson.bbcode:146
-#, fuzzy
 msgid "Call the [code]rotate()[/code] and [code]move_local_x()[/code] functions"
-msgstr "为此，请将 [code]rotate()[/code] 和 [code]move_local_x()[/code] 函数添加到 [code]_process()[/code]。"
+msgstr "调用 [code]rotate()[/code] 和 [code]move_local_x()[/code] 函数"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-11-time-delta/lesson.bbcode:1
@@ -2928,9 +2857,8 @@ msgid "That is why the [code]_process()[/code] function receives a [code]delta[/
 msgstr "这就是 [code]_process()[/code] 函数接收 [code]delta[/code] 参数的原因。"
 
 #: course/lesson-11-time-delta/lesson.bbcode:59
-#, fuzzy
 msgid "Delta represents a time difference. It's the time it took Godot to complete the previous frame, in seconds."
-msgstr "单词“delta”代表时间差。这是自上一帧以来经过的时间，以秒为单位。"
+msgstr "Delta 表示一段时间差，即 Godot 完成上一帧所用的时间，单位为秒。"
 
 #: course/lesson-11-time-delta/lesson.bbcode:60
 msgid "We can use it to make sure the game runs at the same speed on all computers."
@@ -3008,9 +2936,8 @@ msgstr "为什么我们在这个例子中用的值是 3.0？"
 #. TRANSLATORS: Note content
 #. The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-11-time-delta/lesson.bbcode:80
-#, fuzzy
 msgid "At the top of the lesson, we made the robot rotate a fixed amount every frame: [code]0.05[/code] [glossary term=\"radians\"]."
-msgstr "在课程的开始时期，我们让机器人每帧旋转一个固定的量：[code]0.05[/code] 弧度。"
+msgstr "在本课开头，我们让机器人每帧旋转固定的角度：[code]0.05[/code] [glossary term=\"radians\"]弧度。"
 
 #. TRANSLATORS: Note content
 #: course/lesson-11-time-delta/lesson.bbcode:81
@@ -3135,9 +3062,8 @@ msgstr "机器人应该每秒旋转 [code]2[/code] 弧度。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-11-time-delta/lesson.bbcode:126
-#, fuzzy
 msgid "Multiply the radians by [code]delta[/code]"
-msgstr "要进行转换，请将单元格坐标乘以[code]cell_size[/code]。"
+msgstr "将弧度乘以 [code]delta[/code]"
 
 #. TRANSLATORS: Practice title
 #: course/lesson-11-time-delta/lesson.bbcode:146
@@ -3151,9 +3077,8 @@ msgstr "在这个练习中，使用 delta 使机器人做平滑的圆周运动�
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-11-time-delta/lesson.bbcode:146
-#, fuzzy
 msgid "The robot should rotate [code]2[/code] radians per second and move [code]100[/code] pixels per second forward. This combination makes it travel in a clockwise circle."
-msgstr "为了实现这种运动，机器人应该每秒旋转 [code]2[/code] 弧度，并以每秒 [code]100[/code] 个像素的线速度向顺时针方向移动。"
+msgstr "机器人应每秒旋转 [code]2[/code] 弧度，并以每秒 [code]100[/code] 像素的速度向前移动。两种运动结合后，它会沿顺时针方向绕圈。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-11-time-delta/lesson.bbcode:146
@@ -3162,9 +3087,8 @@ msgstr "[b]请注意：[/b]在调用函数时请将值写在函数的小括号�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-11-time-delta/lesson.bbcode:146
-#, fuzzy
 msgid "Make sure to multiply each parameter by [code]delta[/code]"
-msgstr "要进行转换，请将单元格坐标乘以[code]cell_size[/code]。"
+msgstr "确保每个参数都乘以 [code]delta[/code]"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-12-using-variables/lesson.bbcode:1
@@ -3358,15 +3282,13 @@ msgstr "使用变量来存储数值，代码会更易于阅读。通过将值存
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-12-using-variables/lesson.bbcode:85
-#, fuzzy
 msgid "Define the [code]angular_speed[/code] variable at the top of the script to make it script-wide"
-msgstr "我们创建了 [code]angular_speed[/code] 变量，然后为它分配 [code]4[/code] 的值。"
+msgstr "在脚本顶部定义 [code]angular_speed[/code] 变量，使其在整个脚本中可用"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-12-using-variables/lesson.bbcode:85
-#, fuzzy
 msgid "Don't forget to use it in the [code]rotate()[/code] function"
-msgstr "以 [code]_process()[/code] 函数为例。"
+msgstr "别忘了在 [code]rotate()[/code] 函数中使用它"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-12-using-variables/lesson.bbcode:85
@@ -3484,7 +3406,7 @@ msgstr "在我们的例子中，[i]如果[/i] 生命值超过最大值，我们�
 
 #: course/lesson-13-conditions/lesson.bbcode:47
 msgid "To define a condition, we use the [code]if[/code] keyword. We write a line starting with [code]if[/code], [ignore]type the condition to evaluate, and end the line with a colon."
-msgstr "要定义条件，我们使用 [code]if[/code]（如果） 关键字。以 [code]if[/code] 开头，键入要评估的条件，并以冒号结束该行。"
+msgstr "定义条件时使用 [code]if[/code] 关键字。写一行以 [code]if[/code] 开头的代码，[ignore]输入要判断的条件，并以冒号结束。"
 
 #: course/lesson-13-conditions/lesson.bbcode:54
 msgid "Notice the [code]>[/code] comparison sign. We read this symbol as \"greater than\"."
@@ -3644,7 +3566,6 @@ msgstr "下面是四个比较符号及其含义："
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
-#, fuzzy
 msgid ""
 "[ul]\n"
 "[code]>[/code]  Greater than\n"
@@ -3652,11 +3573,7 @@ msgid ""
 "[code]==[/code] Equal to\n"
 "[code]!=[/code] Not equal to\n"
 "[/ul]"
-msgstr ""
-"[code]>[/code] 意思是“大于”\n"
-"[code]<[/code] 意思是“小于”\n"
-"[code]==[/code] 意思是“等于”\n"
-"[code]!=[/code] 表示“不等于”"
+msgstr "[ul] [code]>[/code] 大于 [code]<[/code] 小于 [code]==[/code] 等于 [code]!=[/code] 不等于 [/ul]"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
@@ -3665,9 +3582,8 @@ msgstr "例如，如果 [code]health[/code] 等于 [code]100[/code]，而消息�
 
 #. TRANSLATORS: Practice description
 #: course/lesson-13-conditions/lesson.bbcode:107
-#, fuzzy
 msgid "Comparing values allows us to make decisions in code. But there's something wrong with these statements..."
-msgstr "比较值的大小的话，就能在代码中做出各种决定。但是这里的代码状况有点不对头。。"
+msgstr "比较值可以让代码作出决定。但下面这些语句有些不对……"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:107
@@ -3701,25 +3617,20 @@ msgstr "我已经为你定义了一个 [code]health[/code] 变量，初始值是
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:149
-#, fuzzy
 msgid "To check your code, I will call the [code]heal()[/code] function twice, like this:"
-msgstr "下面的循环将更改 [code]cell[/code] 三次。"
+msgstr "为了检查你的代码，我会像这样调用两次 [code]heal()[/code] 函数："
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:149
-#, fuzzy
 msgid ""
 "[code]heal(40)[/code]\n"
 "[code]heal(40)[/code]"
-msgstr ""
-"[code]draw_corner(240)[/code]\n"
-"[code]draw_corner(120)[/code]"
+msgstr "[code]heal(40)[/code]\n[code]heal(40)[/code]"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:149
-#, fuzzy
 msgid "After those two calls, [code]health[/code] should be equal to [code]80[/code]."
-msgstr "在这种情况下，需要你先把 [code]health[/code] 数字转换为 [code]String[/code]。"
+msgstr "两次调用后，[code]health[/code] 应等于 [code]80[/code]。"
 
 #. TRANSLATORS: Practice description
 #: course/lesson-13-conditions/lesson.bbcode:149
@@ -3733,9 +3644,8 @@ msgstr "起始代码已经把 amount 加到了 [code]health[/code] 变量上：[
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:149
-#, fuzzy
 msgid "Use [code]if health > 80:[/code] to detect when health went too high."
-msgstr "[code]health < 5:[/code] 行的意思是“生命值小于 5（health is less than 5）”。"
+msgstr "使用 [code]if health > 80:[/code] 来检测血量是否过高。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:149
@@ -3754,23 +3664,20 @@ msgstr "我们想像很多 RPG 一样在屏幕上显示生命值数字。但现�
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
-#, fuzzy
 msgid "Complete the [code]take_damage()[/code] function so it does two things:"
-msgstr "添加新代码到 [code]take_damage()[/code] 函数，以实现下述功能："
+msgstr "完成 [code]take_damage()[/code] 函数，使它完成两件事："
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
-#, fuzzy
 msgid ""
 "1. Subtract [code]amount[/code] from [code]health[/code].\n"
 "2. If [code]health[/code] is below [code]0[/code] after that, set it back to [code]0[/code]."
-msgstr "如果 [code]health[/code] 低于 [code]0[/code]，请重新将其设置为 [code]0[/code]。"
+msgstr "1. 从 [code]health[/code] 中减去 [code]amount[/code]。 2. 如果之后 [code]health[/code] 低于 [code]0[/code]，则将其重置为 [code]0[/code]。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
-#, fuzzy
 msgid "To check your code, I will call your [code]take_damage()[/code] function three times, like this:"
-msgstr "添加新代码到 [code]take_damage()[/code] 函数，以实现下述功能："
+msgstr "为了检查你的代码，我会像这样调用你的 [code]take_damage()[/code] 函数三次："
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
@@ -3785,9 +3692,8 @@ msgstr ""
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
-#, fuzzy
 msgid "After those three calls, [code]health[/code] should equal [code]0[/code], and not [code]-10[/code] or another value."
-msgstr "如果 [code]health[/code] 低于 [code]0[/code]，请重新将其设置为 [code]0[/code]。"
+msgstr "在这三次调用之后，[code]health[/code] 应该等于 [code]0[/code]，而不是 [code]-10[/code] 或其他值。"
 
 #. TRANSLATORS: Practice description
 #: course/lesson-13-conditions/lesson.bbcode:178
@@ -3837,7 +3743,7 @@ msgstr "在本课中，我们把重心放在增加机器人的 [code]max_health[
 
 #: course/lesson-14-multiplying/lesson.bbcode:20
 msgid "The variable [code]max_health[/code] is the maximum amount the robot's [code]health[/code] can be. We change our [code]heal()[/code] function to use this variable."
-msgstr "变量 [code]max_health[/code] 是机器人的 [code]血量[/code] 可以达到的最大值。用这个来把 [code]take_damage()[/code] 函数做些改进。"
+msgstr "变量 [code]max_health[/code] 表示机器人的 [code]health[/code] 能达到的最大值。我们会修改 [code]heal()[/code] 函数来使用这个变量。"
 
 #: course/lesson-14-multiplying/lesson.bbcode:23
 msgid "We could add [code]5[/code] to the [code]max_health[/code] every time the robot levels up."
@@ -4004,7 +3910,7 @@ msgstr "添加新代码到 [code]take_damage()[/code] 函数，以实现下述�
 #. TRANSLATORS: Practice goal
 #: course/lesson-14-multiplying/lesson.bbcode:110
 msgid "- [code]if[/code] the robot's [code]level[/code] is greater than [code]2[/code], reduce the damage [code]amount[/code] by 50%"
-msgstr "- [code]如果（if）[/code]机器人的[code]level[/code]大于[code]2[/code]，伤害[code]amount[/code] 的量减少50%"
+msgstr "- [code]if[/code] 机器人的 [code]level[/code] 大于 [code]2[/code]，就把伤害 [code]amount[/code] 降低 50%"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-14-multiplying/lesson.bbcode:110
@@ -4023,9 +3929,8 @@ msgstr "你需要在函数顶部使用一个 [code]if[/code] 语句，检查机�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-14-multiplying/lesson.bbcode:110
-#, fuzzy
 msgid "To reduce the [code]amount[/code], multiply it by a value less than [code]1[/code]"
-msgstr "然后，[code]damage *= 2[/code] 是把damage乘以 [code]2[/code] 达到 [code]30[/code]。"
+msgstr "要减少[code]amount[/code]，将其乘以一个小于[code]1[/code]的值"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-14-multiplying/lesson.bbcode:110
@@ -4065,9 +3970,8 @@ msgstr "什么是向量？"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-16-2d-vectors/lesson.bbcode:15
-#, fuzzy
 msgid "A [glossary term=\"vector\"], in physics, is a quantity with a magnitude and a direction. For example, a force applied to some object, the velocity (speed and direction) of a character, and so on."
-msgstr "在物理学中，向量是具有大小和方向的量。例如，施加到某个对象上的力、角色的速度（速度大小和速度方向）等等。"
+msgstr "在物理学中，[glossary term=\"vector\"]向量是既有大小又有方向的量，例如施加在物体上的力、角色的速度（速率和方向）等。"
 
 #: course/lesson-16-2d-vectors/lesson.bbcode:16
 msgid "We often represent this quantity with an arrow."
@@ -4207,9 +4111,8 @@ msgstr "为了直观地显示我们的机器人已经变强了，让我们在每
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-16-2d-vectors/lesson.bbcode:73
-#, fuzzy
 msgid "You can add a line to increase the [code]scale[/code] anywhere in the [code]level_up()[/code] function"
-msgstr "在调用 [code]add_order()[/code] 函数时，我们可以用字符串来表示一道菜品。"
+msgstr "你可以在 [code]level_up()[/code] 函数中的任意位置添加一行代码来增加 [code]scale[/code]。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-16-2d-vectors/lesson.bbcode:73
@@ -4263,9 +4166,8 @@ msgstr "定义函数时，我们使用 [code]func[/code] 关键字。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-16-2d-vectors/lesson.bbcode:90
-#, fuzzy
 msgid "The first line is [code]func reset_robot():[/code]"
-msgstr "机器人的起始单元是 [code]Vector2(2, 0)[/code]。"
+msgstr "第一行是 [code]func reset_robot():[/code]"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-17-while-loops/lesson.bbcode:1
@@ -4476,22 +4378,19 @@ msgstr "我们把机器人的位置存储在名为 [code]cell[/code] 的变量�
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "The board size is stored in a variable named [code]board_size[/code] that contains a [code]Vector2[/code] value."
-msgstr "定义一个名为 [code]health[/code] 的变量，其起始值为 [code]100[/code]。"
+msgstr "棋盘大小存储在一个名为 [code]board_size[/code] 的变量中，该变量包含一个 [code]Vector2[/code] 值。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "Use a [code]while[/code] loop to move the robot one step at a time so the function works for any board size."
-msgstr "确保用到了 [code]while[/code] 循环，以便该函数适用于任何尺寸的棋盘。"
+msgstr "使用 [code]while[/code] 循环让机器人每次移动一步，使该函数适用于任意大小的棋盘。"
 
 #. TRANSLATORS: Practice description
 #. The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "Use a [glossary term=\"while loop\"] to have the robot move from the top of the board to the bottom."
-msgstr "用 while 循环让机器人从棋盘的顶部移动到底部。"
+msgstr "使用[glossary term=\"while loop\"]while 循环让机器人从棋盘顶部移动到底部。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-17-while-loops/lesson.bbcode:103
@@ -4520,7 +4419,7 @@ msgstr "For循环入门"
 
 #: course/lesson-18-for-loops/lesson.bbcode:7
 msgid "In the last lesson, we looked at [code]while[/code] loops. We found they were useful if we don't know how many times we should repeat code. But [code]while[/code] loops can result in infinite loops if we're not careful."
-msgstr "在上一课中，我们学习了 [code]while[/code] 循环。 如果我们要重复代码，但是不知道应该重复多少次，它就很有用。"
+msgstr "上一课中，我们学习了 [code]while[/code] 循环。当不知道代码应该重复多少次时，它很有用。但如果不小心，[code]while[/code] 循环也可能导致无限循环。"
 
 #: course/lesson-18-for-loops/lesson.bbcode:8
 msgid "For example, the loop below never ends because we never increment [code]number[/code]."
@@ -4532,9 +4431,8 @@ msgstr "有一种更安全且通常更简便的循环：[code]for[/code] 循环�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-18-for-loops/lesson.bbcode:12
-#, fuzzy
 msgid "Unlike [code]while[/code] loops, [code]for[/code] loops don't run forever, so you're much less likely to get infinite loop bugs in your game. [b]We recommend using [glossary term=\"for loops\"] instead of while loops because of this[/b]."
-msgstr "与 [code]while[/code] 循环不同，[code]for[/code] 循环不会无限运行，因此在游戏中出现错误（bugs）的可能性要小得多。 [b]正因如此，我们建议优先使用 for 循环而不是 while 循环[/b]。"
+msgstr "与 [code]while[/code] 循环不同，[code]for[/code] 循环不会永远运行，因此游戏中出现无限循环错误的概率小得多。[b]因此，我们建议使用[glossary term=\"for loops\"]for 循环而不是 while 循环[/b]。"
 
 #: course/lesson-18-for-loops/lesson.bbcode:13
 msgid "In this example, I changed the code above to use a [code]for[/code] loop instead. The loop below will change the [code]cell[/code] three times."
@@ -4647,9 +4545,8 @@ msgid "With the [code]for[/code] loop, we check the board's width first. Then we
 msgstr "使用 [code]for[/code] 循环时，我们先检查棋盘宽度，然后让机器人移动相应次数。这比反复检查机器人是否到达棋盘末端更简单。"
 
 #: course/lesson-18-for-loops/lesson.bbcode:74
-#, fuzzy
 msgid "The function still works the same way. You can run it below."
-msgstr "这个函数的功能还是一样的。 你可以在下面执行它。"
+msgstr "这个函数的工作方式仍然相同。你可以在下方运行它。"
 
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "In the practices, we'll use [code]for[/code] loops in different ways to get you used to using them."
@@ -4672,9 +4569,8 @@ msgstr "这一次，在 [code]move_to_bottom()[/code] 函数中使用 [code]for[
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "The board size is determined by the [code]Vector2[/code] variable named [code]board_size[/code]."
-msgstr "棋盘大小由变量 [code]Vector2[/code] [code]board_size[/code]（棋盘大小） 决定。"
+msgstr "棋盘大小由名为 [code]board_size[/code] 的 [code]Vector2[/code] 变量决定。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
@@ -4688,15 +4584,13 @@ msgstr "使用 for 循环让机器人从棋盘的顶部移动到底部。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "You'll have to alter the [code]y[/code] sub-variable of [code]cell[/code] to move the robot downwards"
-msgstr "例如，要访问变量 [code]position[/code] 的子变量 [code]x[/code]，就写 [code]position.x[/code]。"
+msgstr "你需要修改 [code]cell[/code] 的 [code]y[/code] 子变量，让机器人向下移动"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "Call [code]range(n)[/code] to get a list of numbers from [code]0[/code] to [code]n - 1[/code]"
-msgstr "Godot 有这个叫 [code]range()[/code] 的辅助函数 。 调用 [code]range(n)[/code] 会创建一个从 [code]0[/code] 到 [code]n - 1[/code] 的数字列表。"
+msgstr "调用 [code]range(n)[/code] 可得到一个从 [code]0[/code] 到 [code]n - 1[/code] 的数字列表"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
@@ -4749,9 +4643,8 @@ msgstr "我们在上一课中看到的 [code]range()[/code] 函数会输出一�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-19-creating-arrays/lesson.bbcode:7
-#, fuzzy
 msgid "A list of values, numbers or otherwise, has a precise name in code: we call it an [i][glossary term=\"array\"][/i]. So we can say calling the [code]range()[/code] function produces an [i]array[/i] of numbers."
-msgstr "数值或其他值的列表在代码中有一个准确的名称：我们称之为 [i]数组(array)[/i]。因此，我们可以说调用 [code]range()[/code] 函数产生了一个由数字构成的[i]数组[/i] 。"
+msgstr "由数字或其他值组成的列表在代码中有一个准确名称：我们称它为[i][glossary term=\"array\"]数组[/i]。因此，可以说调用 [code]range()[/code] 函数会产生一个数字[i]数组[/i]。"
 
 #: course/lesson-19-creating-arrays/lesson.bbcode:8
 msgid "We could directly write and use that array inside our [code]for[/code] loop instead of the [code]range()[/code] function. You can run the next function step-by-step to see how it works."
@@ -4766,9 +4659,8 @@ msgid "But we could name it anything we'd like!"
 msgstr "不过，我们也可以给它取任何名字！"
 
 #: course/lesson-19-creating-arrays/lesson.bbcode:21
-#, fuzzy
 msgid "If we \"unroll\" the [code]for[/code] loop above, we'd get the following code with the exact same behaviour:"
-msgstr "如果我们 \"展开 \"上面的 [code]for[/code] 循环，就会得到以下代码，其行为完全相同："
+msgstr "如果把上面的 [code]for[/code] 循环“展开”，就会得到下面这段行为完全相同的代码："
 
 #. TRANSLATORS: Heading
 #: course/lesson-19-creating-arrays/lesson.bbcode:23
@@ -4979,9 +4871,8 @@ msgstr "对于数组中的每个元素，[code]for[/code] 循环将其提取出�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:18
-#, fuzzy
 msgid "Inside the loop, you can access the [code]number[/code] variable, which changes on each [i][glossary term=\"iteration\"][/i]."
-msgstr "在循环内部，可以访问到 [code]number[/code] 变量，该变量在每次 [i]迭代[/i] 时都会发生变化。"
+msgstr "在循环内部，可以访问 [code]number[/code] 变量；它会在每次[i][glossary term=\"iteration\"]迭代[/i]时变化。"
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:19
 msgid "The code works regardless of the array or where you store it. Often, you will store arrays in variables for easy access."
@@ -5044,9 +4935,8 @@ msgid "It's the same principle with unit selection."
 msgstr "与选中多个单位的原理是相同的。"
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:60
-#, fuzzy
 msgid "For each coordinate in an array named [code]selected_units[/code], we check if there is a unit in that cell. If so, we select it. "
-msgstr "对于名为 [code]selected_units[/code] （选中单位）的数组中的每个坐标，我们检查该单元格中是否有一个单元。 如果是这样，选中它。"
+msgstr "对于名为 [code]selected_units[/code] 的数组中的每个坐标，我们都会检查对应单元格中是否有单位；如果有，就选中它。"
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:61
 msgid "In that case, we use an array, a loop, and a condition together."
@@ -5077,9 +4967,8 @@ msgid "We'll revisit those two features again in the following lessons."
 msgstr "在接下来的课程中，我们会重温这两个功能的。"
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:83
-#, fuzzy
 msgid "The beauty of loops is that they work regardless of the size of your arrays. "
-msgstr "循环的美妙之处在于，无论数组大小如何，它都可以工作。"
+msgstr "循环的妙处在于，无论数组大小如何，它们都能正常工作。"
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:84
 msgid "The code just works whether you have one or ten thousand units to select. It is all accomplished with only a couple lines of code."
@@ -5125,9 +5014,8 @@ msgstr "你应该先写一个 for 循环，遍历 [code]robot_path[/code] 中的
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:83
-#, fuzzy
 msgid "You need to pass the cell position to the robot's [code]move_to()[/code] function in the loop."
-msgstr "你需要用数组的 [code]pop_back()[/code] 函数，从上到下依次移除它们。"
+msgstr "你需要在循环中将单元格位置传递给机器人的 [code]move_to()[/code] 函数。"
 
 #. TRANSLATORS: Practice title
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:106
@@ -5315,13 +5203,10 @@ msgstr "该机器人具有以下动画名称："
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-21-strings/lesson.bbcode:73
-#, fuzzy
 msgid ""
 "- [code]\"jab\"[/code] (makes the robot perform a quick punch)\n"
 "- [code]\"uppercut\"[/code] (the robot uses a powerful jumping punch)"
-msgstr ""
-"- [code]jab[/code]（让机器人快速出拳）\n"
-"- [code]uppercut[/code]（机器人使用强力的上勾拳）"
+msgstr "- [code]\"jab\"[/code]（让机器人快速出拳）\n- [code]\"uppercut\"[/code]（机器人使用强力的上勾拳）"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-21-strings/lesson.bbcode:73
@@ -5345,9 +5230,8 @@ msgstr "把每个动画名称添加到 combo 数组时，记得使用 (\"\")。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-21-strings/lesson.bbcode:73
-#, fuzzy
 msgid "Use a for loop and the [code]play_animation()[/code] function for each animation name"
-msgstr "然后，对于数组中的每个动作名，调用 [code]play_animation()[/code] 函数来依次播放它们。"
+msgstr "使用 for 循环，并针对每个动画名称调用 [code]play_animation()[/code] 函数"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-22-functions-return-values/lesson.bbcode:1
@@ -5360,9 +5244,8 @@ msgstr "到目前为止，你已经了解到函数是一种将指令分组、为
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-22-functions-return-values/lesson.bbcode:6
-#, fuzzy
 msgid "Functions can also make calculations and [glossary term=\"return\"] new values."
-msgstr "函数也可以进行计算并[i]return[/i]新的值。"
+msgstr "函数还可以进行计算并[glossary term=\"return\"]返回新值。"
 
 #: course/lesson-22-functions-return-values/lesson.bbcode:7
 msgid "Let's look at some examples to see why this is useful."
@@ -5420,7 +5303,7 @@ msgstr "在游戏中，[code]lerp()[/code] 通常用于使物体平滑地向目�
 
 #: course/lesson-22-functions-return-values/lesson.bbcode:44
 msgid "[b]Note:[/b] In the code example below, I wrote the [code]lerp()[/code] function call across multiple lines for readability. This works exactly the same as writing it on one line."
-msgstr "[b]注意：[/b]为了提高可读性，在下面的代码示例中我将`lerp()`函数调用写成了多行。这与将其写在一行上效果完全相同。"
+msgstr "[b]注意：[/b]为了便于阅读，下面的代码示例把 [code]lerp()[/code] 函数调用写成了多行；它与写在一行的效果完全相同。"
 
 #: course/lesson-22-functions-return-values/lesson.bbcode:49
 msgid "Every frame, the code calculates a position somewhere between the turtle and the mouse cursor. The [code]lerp()[/code] function takes care of everything."
@@ -5538,15 +5421,13 @@ msgstr "我们需要一个函数来将网格坐标转换为像素位置。请完
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-22-functions-return-values/lesson.bbcode:96
-#, fuzzy
 msgid "To convert a cell coordinate to pixels, multiply the [code]cell[/code] by [code]cell_size[/code]."
-msgstr "要进行转换，请将单元格坐标乘以[code]cell_size[/code]。"
+msgstr "要将单元格坐标转换为像素，请将[code]cell[/code]乘以[code]cell_size[/code]。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-22-functions-return-values/lesson.bbcode:96
-#, fuzzy
 msgid "Use the [code]return[/code] keyword to send the result back. For example: [code]return cell * cell_size[/code]"
-msgstr "[code]return[/code]关键字将计算出的值返回给调用该函数的代码。"
+msgstr "使用 [code]return[/code] 关键字将结果返回。例如：[code]return cell * cell_size[/code]"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-23-append-to-arrays/lesson.bbcode:1
@@ -5746,9 +5627,8 @@ msgstr "箱子在平台上越堆越多。从数组中把它们弹出来，腾出
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:103
-#, fuzzy
 msgid "Think about how [code]while[/code] loops work."
-msgstr "[code]while[/code] 循环还有很多其他好用途："
+msgstr "思考一下 [code]while[/code] 循环是如何工作的。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:103
@@ -5874,9 +5754,8 @@ msgstr "[b]检查数组的大小[/b]"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-24-access-array-indices/lesson.bbcode:60
-#, fuzzy
 msgid "Arrays come with a [glossary term=\"member function\"] named [code]size()[/code]. You can call it on the array anytime to know its [i]current[/i] size."
-msgstr "数组自带一个名为 [code]size()[/code] 的成员函数。你可以随时在数组上调用它，来获取数组 [i]当前[/i] 的大小。"
+msgstr "数组自带一个名为 [code]size()[/code] 的[glossary term=\"member function\"]成员函数。你可以随时在数组上调用它，获取数组[i]当前[/i]的大小。"
 
 #: course/lesson-24-access-array-indices/lesson.bbcode:63
 msgid "The maximum index you can access in an array is [code]array.size() - 1[/code]: it's the last item in the array."
@@ -5986,9 +5865,8 @@ msgstr "但是，仅使用一个物品名称的数组，没办法轻松跟踪每
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:9
-#, fuzzy
 msgid "Instead, we can bundle the item names and amounts into a single [glossary term=\"dictionary\"]."
-msgstr "更进一步的话，可以将物品名称和数量捆绑到同一个 [i]字典[/i]（dictionary） 中。"
+msgstr "我们可以把物品名称和数量放进同一个[glossary term=\"dictionary\"]字典。"
 
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:10
 msgid "A dictionary is a data structure that allows you to map pairs of values. In the pair, we call the first value a [i]key[/i] as we use it to access the second."
@@ -6240,9 +6118,8 @@ msgid "You can loop over dictionaries, just like you learned to loop over arrays
 msgstr "你可以遍历字典，就像你学过遍历数组一样。当你在字典上循环时，你会一个接一个地得到它的键。然后可以使用每个键来获取它的值。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:8
-#, fuzzy
 msgid "Let's see how this works with two examples."
-msgstr "让我们通过两个示例来看看它是如何工作的。"
+msgstr "让我们通过两个示例看看它是如何工作的。"
 
 #. TRANSLATORS: Heading
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:7
@@ -6266,28 +6143,24 @@ msgid "Looping over dictionary keys is so common that GDScript gives you a short
 msgstr "遍历字典键是非常常见的，因此GDScript为您提供了一个快捷方式。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:22
-#, fuzzy
 msgid "You can write the dictionary variable name directly after the [code]in[/code] keyword in a [code]for[/code] loop. GDScript automatically loops over the dictionary's keys."
-msgstr "相反，可以在[code]for[/code] 循环的 [code]in[/code] 关键字之后直接键入变量名称（如下）。编程语言懂你在暗示想要遍历字典的键。"
+msgstr "你可以在 [code]for[/code] 循环的 [code]in[/code] 关键字后直接写字典变量名。GDScript 会自动遍历字典的键。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:29
 msgid "Remember: the name after the [code]for[/code] keyword is a variable name you choose yourself. You could call it [code]item_name[/code], [code]item[/code], [code]key[/code], or anything else. This variable holds one key at a time as the loop runs."
-msgstr "记住：[/code]关键字的[code]后面的名称是您自己选择的变量名。你可以称之为[code]项目_名称[/code]、[code]项[/code]、[code]键[/code]或其他任何内容。这个变量在循环运行时一次保存一个键。"
+msgstr "记住：[code]for[/code] 关键字后面的名称是你自己选择的变量名。它可以叫 [code]item_name[/code]、[code]item[/code]、[code]key[/code] 或其他名称。循环运行时，这个变量每次保存一个键。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:30
-#, fuzzy
 msgid "You can get each value with the syntax [code]dictionary[key][/code], as you learned in the previous lesson."
-msgstr "你可以用上一课中学到的语法 [code]dictionary[key][/code] 来获取键对应的值。"
+msgstr "正如上一课所学，可以使用 [code]dictionary[key][/code] 语法获取每个值。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:31
-#, fuzzy
 msgid "So we can loop over the inventory keys, get their values, and display that information on screen."
-msgstr "我们可以遍历字典inventory的所有键，获取对应的值，并在用户界面中显示所有这些信息。"
+msgstr "因此，我们可以遍历背包字典的键，获取对应的值，并在屏幕上显示这些信息。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:35
-#, fuzzy
 msgid "Instead of printing the key-value pairs to the output console, we can write and call a function that displays items on the screen."
-msgstr "与其将键值对打印到输出控制台，我们可以更进一步，编写专门的函数，用来将物品和数量展示在游戏的UI（User Interface）上。"
+msgstr "除了把键值对打印到输出控制台，我们还可以编写并调用一个函数，在屏幕上显示物品。"
 
 #. TRANSLATORS: Heading
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:39
@@ -6295,29 +6168,24 @@ msgid "Mapping grid cells to units"
 msgstr "将网格上的位置和单位联系起来"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:49
-#, fuzzy
 msgid "You can also use a dictionary to store which units are at which positions on a game board."
-msgstr "在棋盘网格上，用字典还可以将单位和他们所在的位置用映射关系联系起来。"
+msgstr "你还可以使用字典记录游戏棋盘上各个位置有哪些单位。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:50
-#, fuzzy
 msgid "This is how you'd typically code a board game, a grid-based RPG, or a tactical RPG."
-msgstr "通常，这是编写棋盘游戏、或者基于网格的RPG、战术RPG游戏的方式。"
+msgstr "棋盘游戏、网格 RPG 或战术 RPG 通常会采用这种方式编写。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:51
-#, fuzzy
 msgid "So far, we used [code]String[/code] keys. But GDScript dictionaries can use any type as a key. In this example, we use [code]Vector2[/code] values as keys to represent grid positions."
-msgstr "虽然现目前我们主要用的是[code]String[/code]（字符串）键，但 GDScript 的字典接受任何值类型的键，任何类型的键都可以映射给任何类型的值。"
+msgstr "到目前为止，我们使用的是[code]String[/code]键。但GDScript字典可以使用任何类型作为键。在本例中，我们使用[code]Vector2[/code]值作为键来表示网格位置。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:52
-#, fuzzy
 msgid "The only rule is that every key in a dictionary must be unique."
-msgstr "唯一的限制是，每个键都必须是唯一的。"
+msgstr "唯一的规则是：字典中的每个键都必须唯一。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:53
-#, fuzzy
 msgid "With a [code]for[/code] loop, you can place all the units on the board when a game starts."
-msgstr "使用 [code]for[/code] 循环和键值对，可以在游戏开始时将单位放置在棋盘上。"
+msgstr "借助 [code]for[/code] 循环，可以在游戏开始时把所有单位放到棋盘上。"
 
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:59
 msgid "In the following practices, you will loop over dictionaries and process their content."
@@ -6330,33 +6198,28 @@ msgstr "显示背包的内容"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:59
-#, fuzzy
 msgid "We use a dictionary to store the player's inventory. The keys are item names, and the values are how many of each item the player has."
-msgstr "我们使用字典来代表玩家在这个游戏中的背包库存。字典的键是物品的名称，映射的值是玩家拥有的对应物品的数量。"
+msgstr "我们使用字典存储玩家的背包。键是物品名称，值是玩家拥有该物品的数量。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:59
-#, fuzzy
 msgid "Loop over the dictionary and display every item in the inventory."
-msgstr "你的任务是遍历字典并显示背包中每个物品的名称和数量。"
+msgstr "遍历字典，并显示背包中的每件物品。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:59
-#, fuzzy
 msgid "Call the [code]display_item()[/code] function for each item. It takes two arguments: the item name and the amount."
-msgstr "为此，请调用 [code]display_item()[/code]（显示物品）函数。它有两个参数：物品名称和数量。"
+msgstr "为每件物品调用 [code]display_item()[/code] 函数。它接收两个参数：物品名称和数量。"
 
 #. TRANSLATORS: Practice description
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:59
-#, fuzzy
 msgid "The player's inventory needs to appear on screen. Use a loop to display every item."
-msgstr "我们需要在屏幕上显示玩家有什么物品，但是现在缺少能执行此操作的代码。用循环代码显示出每个物品。"
+msgstr "玩家的背包需要显示在屏幕上。使用循环显示每件物品。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:59
-#, fuzzy
 msgid "The [code]display_item()[/code] function needs the item name and its amount. You need to get the amount using the item name as a key in the [code]inventory[/code] dictionary."
-msgstr "为此，请调用 [code]display_item()[/code]（显示物品）函数。它有两个参数：物品名称和数量。"
+msgstr "[code]display_item()[/code] 函数需要物品名称和数量。你需要使用物品名称作为键，在 [code]inventory[/code] 字典中获取数量。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:59
@@ -6370,21 +6233,18 @@ msgstr "将单元放置在棋盘上"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:86
-#, fuzzy
 msgid "We have a dictionary named [code]units[/code]. It maps cell positions on the grid to the type of unit at that position."
-msgstr "我们有一个名为[code]units[/code]（单元）的字典，它将网格上的一个位置和要放在那里的单位映射起来。"
+msgstr "我们有一个名为 [code]units[/code] 的字典。它把网格中的单元格位置映射到该位置上的单位类型。"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:86
-#, fuzzy
 msgid "Use a for loop to place every unit on the game board. Call the [code]place_unit()[/code] function for each unit. It takes two arguments: first the cell position, then the unit type."
-msgstr "使用 for 循环和 [code]place_unit()[/code]（放置单位）函数，将units字典中的所有单位放置在游戏棋盘上正确的位置是上。"
+msgstr "使用 for 循环把每个单位放到游戏棋盘上。为每个单位调用 [code]place_unit()[/code] 函数；它接收两个参数：先传入单元格位置，再传入单位类型。"
 
 #. TRANSLATORS: Practice description
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:86
-#, fuzzy
 msgid "At the start of each battle, units need to appear on the game board. Loop over the dictionary to place them."
-msgstr "我们想在每场战斗开始时用单位填充我们的游戏棋盘。 循环遍历字典以将单位放置在棋盘上。"
+msgstr "每场战斗开始时，单位都需要出现在游戏棋盘上。遍历字典来放置它们。"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:86
@@ -6403,9 +6263,8 @@ msgstr "值类型"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-27-value-types/lesson.bbcode:3
-#, fuzzy
 msgid "In your code, values have a particular [glossary term=\"type\"]. You have already learned about several: whole numbers, decimal numbers, strings, 2D vectors, arrays, and dictionaries."
-msgstr "在你的代码中，不同的值是有特定的[i]类型[/i]的。 其实你已经见过了这几种：整数、小数、字符串、二维向量、数组还有字典。"
+msgstr "在代码中，每个值都有特定的[glossary term=\"type\"]类型。你已经学过其中几种：整数、小数、字符串、二维向量、数组和字典。"
 
 #: course/lesson-27-value-types/lesson.bbcode:4
 msgid "The computer uses the type of a value to know which operations and functions you can use with them."
@@ -6441,9 +6300,8 @@ msgid "But when running the code, we get this strange error."
 msgstr "但是在运行代码时，我们得到了这个奇怪的报错。"
 
 #: course/lesson-27-value-types/lesson.bbcode:33
-#, fuzzy
 msgid "It tells you that you can't add values of type [code]String[/code] and [code]int[/code]: they're incompatible."
-msgstr "它意思是，不能将 [code]String[/code] 和 [code]int[/code] 类型的值加在一块：它们不兼容。"
+msgstr "它说明 [code]String[/code] 和 [code]int[/code] 类型的值不能相加，因为它们不兼容。"
 
 #: course/lesson-27-value-types/lesson.bbcode:34
 msgid "In that case, you need to convert the [code]health[/code] number into a [code]String[/code]."
