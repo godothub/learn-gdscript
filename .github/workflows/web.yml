@@ -14,9 +14,9 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  GODOT_VERSION: 4.7.1
-  GODOT_TAG: 4.7.1-stable
-  GODOT_PATCH: .github/workflows/godot.patch
+  GODOT_VERSION: 4.7.2
+  GODOT_TAG: 4.7.2-stable
+  GODOT_PATCH: .github/godot.patch
   EM_VERSION: 4.0.11
 
 jobs:
@@ -33,7 +33,7 @@ jobs:
         uses: actions/cache@v6.1.0
         with:
           path: .cache/custom-godot/editor
-          key: custom-godot-editor-${{ runner.os }}-${{ env.GODOT_VERSION }}-${{ hashFiles('.github/workflows/godot.patch') }}
+          key: custom-godot-editor-${{ runner.os }}-${{ env.GODOT_VERSION }}-${{ hashFiles('.github/godot.patch') }}
 
       - name: Set up build tools
         if: steps.editor-cache.outputs.cache-hit != 'true'
@@ -57,7 +57,9 @@ jobs:
         run: >-
           scons platform=linuxbsd target=editor production=yes debug_symbols=no lto=none
           x11=no wayland=no alsa=no pulseaudio=no dbus=no speechd=no udev=no
-          vulkan=no opengl3=no -j2
+          vulkan=no opengl3=no disable_xr=yes
+          module_mp3_enabled=no module_ogg_enabled=no module_vorbis_enabled=no
+          module_theora_enabled=no -j2
 
       - name: Store patched editor
         if: steps.editor-cache.outputs.cache-hit != 'true'
@@ -84,7 +86,7 @@ jobs:
         uses: actions/cache@v6.1.0
         with:
           path: .cache/custom-godot/web
-          key: custom-godot-web-${{ runner.os }}-${{ env.GODOT_VERSION }}-${{ env.EM_VERSION }}-${{ hashFiles('.github/workflows/godot.patch') }}
+          key: custom-godot-web-${{ runner.os }}-${{ env.GODOT_VERSION }}-${{ env.EM_VERSION }}-${{ hashFiles('.github/godot.patch') }}
 
       - name: Set up Emscripten
         if: steps.template-cache.outputs.cache-hit != 'true'
@@ -112,7 +114,9 @@ jobs:
         working-directory: godot-source
         run: >-
           scons platform=web target=template_release production=yes debug_symbols=no lto=none
-          threads=no arch=wasm32 -j2
+          threads=no arch=wasm32 disable_3d=yes disable_navigation_2d=yes
+          module_mp3_enabled=no module_ogg_enabled=no module_vorbis_enabled=no
+          module_theora_enabled=no -j2
 
       - name: Store patched Web template
         if: steps.template-cache.outputs.cache-hit != 'true'
