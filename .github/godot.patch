@@ -4019,10 +4019,16 @@ diff --git a/modules/gdscript/register_types.cpp b/modules/gdscript/register_typ
 index 4d86e22d8fa894197e16401a51c16b9bd3715682..7597e3530d69ba6c84a8d06e3a2f303a0cd18e0f 100644
 --- a/modules/gdscript/register_types.cpp
 +++ b/modules/gdscript/register_types.cpp
-@@ -34,0 +35,2 @@
+@@ -34,2 +34,4 @@
+ #include "gdscript_cache.h"
 +#include "gdscript_error_checker.h"
 +#include "gdscript_exposed_tree.h"
-@@ -153,0 +156,49 @@ void initialize_gdscript_module(ModuleInitializationLevel p_level) {
+ #include "gdscript_parser.h"
+@@ -153,4 +155,53 @@ void initialize_gdscript_module(ModuleInitializationLevel p_level) {
+-		GDScriptUtilityFunctions::register_functions();
+-	}
+-
++		GDScriptUtilityFunctions::register_functions();
 +
 +		GDREGISTER_CLASS(GDScriptErrorChecker);
 +		GDREGISTER_CLASS(GDMember);
@@ -4072,3 +4078,6 @@ index 4d86e22d8fa894197e16401a51c16b9bd3715682..7597e3530d69ba6c84a8d06e3a2f303a
 +		GDREGISTER_CLASS(GDVariableNode);
 +		GDREGISTER_CLASS(GDWhileNode);
 +		GDREGISTER_CLASS(GDDataType);
++	}
++
+ #ifdef TOOLS_ENABLED
